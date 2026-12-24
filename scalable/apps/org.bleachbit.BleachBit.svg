@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="case">
+      <stop stop-color="#7b808b"/>
+      <stop offset=".055" stop-color="#a6acb6"/>
+      <stop offset=".11" stop-color="#818692"/>
+      <stop offset=".89" stop-color="#818692"/>
+      <stop offset=".945" stop-color="#a6acb6"/>
+      <stop offset="1" stop-color="#737985"/>
+    </linearGradient>
+    <linearGradient id="aluminium" x2="0" y2="1">
+      <stop stop-color="#e6e9ee"/>
+      <stop offset="1" stop-color="#bec5cf"/>
+    </linearGradient>
+    <linearGradient id="platter" x1="0" y1="0" x2="1" y2=".6">
+      <stop stop-color="#b1b9c5"/>
+      <stop offset=".55" stop-color="#d1d7e0"/>
+      <stop offset="1" stop-color="#b8c0cc"/>
+    </linearGradient>
+    <path id="drive" d="M9 72Q9 70 10 67L23 27Q25 21 31 21H97Q103 21 105 27L118 67Q119 70 119 72V95Q119 104 110 104H18Q9 104 9 95Z"/>
+    <clipPath id="on-drive"><use xlink:href="#drive"/></clipPath>
+    <g id="vent">
+      <rect width="4" height="13" rx="2" fill="#b6bbc4"/>
+      <rect width="4" height="11.5" rx="2" fill="#484d58"/>
+      <path d="M0 4V2a2 2 0 0 1 4 0v2a2 2 0 0 0-4 0" fill="#303641"/>
+    </g>
+    <g id="screw">
+      <ellipse cy="1.5" rx="3.5" ry="2.6" fill="#f3f5f8"/>
+      <ellipse rx="3.5" ry="2.6" fill="#99a1ae"/>
+    </g>
+    <linearGradient id="straw" x1="44" y1="53" x2="74" y2="107" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffeb70"/>
+      <stop offset="1" stop-color="#ffcc31"/>
+    </linearGradient>
+    <path id="handle" fill-rule="evenodd" d="M26.5 18.4a7.4 7.4 0 1 1 14.2-4.2L49.1 49 37.5 52.5ZM36.5 16.3a2.9 2.9 0 1 0-5.8 0 2.9 2.9 0 0 0 5.8 0Z"/>
+    <path id="collar" d="M33.5 60C29.9 56.1 27.6 51.8 26.1 48.2Q24.9 45.35 27.8 44.12C36 40.65 45.2 37.72 53.8 36.04Q56.9 35.43 57.14 38.58L58.2 52Z"/>
+    <path id="band" d="M29.1 55.55Q43.5 48.2 59.05 45.05Q62.25 44.4 63.16 47.54L64.6 52.52Q65.57 55.86 62.17 56.55Q46.85 59.65 32.92 66.75Q29.94 68.27 28.76 65.15L26.88 60.18Q25.68 57.3 29.1 55.55Z"/>
+    <path id="band-depth" d="M26.5683 58.76V61.06Q26.5683 61.732 26.88 62.48L28.76 67.45Q29.94 70.57 32.92 69.05Q46.85 61.95 62.17 58.85Q64.8153 58.313 64.8153 56.172V53.872L61 49Z"/>
+    <path id="bristles" d="M34.2 61 56 52C64.5 56.2 70 73.6 97 79Q99.6 79.5 97.8 81.9
+      Q94.6 86 91.65 89.04Q90.86 89.86 89.8 89.47Q79.7 85.6 72.5 79Q78 86.6 86.5 92.35Q87.42 92.97 86.69 93.78
+      Q84.8 96 80.8 98.65Q80.02 99.18 79.16 98.78Q66 92.6 58 79Q63.5 93.45 75.65 100.94Q76.7 101.58 75.69 102.27
+      Q72.3 104.55 69.7 105.86Q68.8 106.32 68 105.68Q59.4 99.2 53.5 88Q57.5 99.4 64.49 107.23Q65.3 108.2 64.18 108.78
+      Q61 110.5 57 111.68Q56 112 55.28 111.18Q47 102 43.5 88Q45 101 51.67 112.12Q52.3 113.2 51.1 113.54
+      L47 114.7Q44.5 115.4 43.1 113.2C35.7 100 36.2 76 34.2 61Z"/>
+    <path id="ends" d="M34.2 64 56 55 73 80 98.54 80.5V83.5Q98.54 84 97.8 84.9
+      Q94.6 89 91.65 92.04Q90.86 92.86 89.8 92.47Q79.7 88.6 72.5 82V79Q78 86.6 86.5 92.35Q87.03 92.71 87.03 93.07V96.07Q87.03 96.41 86.69 96.78
+      Q84.8 99 80.8 101.65Q80.02 102.18 79.16 101.78Q66 95.6 58 82V79Q63.5 93.45 75.65 100.94Q76.185 101.27 76.185 101.605V104.605Q76.185 104.94 75.69 105.27
+      Q72.3 107.55 69.7 108.86Q68.8 109.32 68 108.68Q59.4 102.2 53.5 91V88Q57.5 99.4 64.49 107.23Q64.83 107.64 64.83 108V111Q64.83 111.45 64.18 111.78
+      Q61 113.5 57 114.68Q56 115 55.28 114.18Q47 105 43.5 91V88Q45 101 51.67 112.12Q51.89 112.49 51.89 112.78V115.78Q51.89 116.32 51.1 116.54
+      L47 117.7Q44.5 118.4 43.1 116.2C35.7 103 36.2 79 34.2 64Z"/>
+    <clipPath id="wood"><use xlink:href="#handle" clip-rule="evenodd"/></clipPath>
+    <clipPath id="on-collar"><use xlink:href="#collar"/></clipPath>
+    <clipPath id="on-band"><use xlink:href="#band"/></clipPath>
+    <clipPath id="on-brush"><use xlink:href="#bristles"/></clipPath>
+    <filter id="cast" x="-30%" y="-25%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+
+  <use xlink:href="#drive" fill="url(#case)"/>
+  <path d="M9 72Q9 70 10 67L23 27Q25 21 31 21H97Q103 21 105 27L118 67Q119 70 119 72Q119 79 111 79H17Q9 79 9 72Z" fill="#fafbff"/>
+  <path d="M11.5 71L25.5 28Q27 23.5 31.5 23.5H96.5Q101 23.5 102.5 28L116.5 71Q117.5 76.5 111 76.5H17Q10.5 76.5 11.5 71Z" fill="url(#aluminium)"/>
+  <ellipse cx="64" cy="51" rx="35" ry="20" fill="#f5f7fa"/>
+  <ellipse cx="64" cy="49" rx="35" ry="20" fill="url(#platter)"/>
+  <ellipse cx="64" cy="49" rx="9" ry="5.5" fill="#9fa8b6"/>
+  <ellipse cx="64" cy="47" rx="9" ry="5.5" fill="#e9edf3"/>
+  <use xlink:href="#screw" x="95" y="30"/>
+  <use xlink:href="#screw" x="22" y="68"/>
+  <use xlink:href="#screw" x="106" y="68"/>
+  <rect x="18" y="87" width="16" height="8" rx="4" fill="#b6bbc4"/>
+  <rect x="18" y="86" width="16" height="8" rx="4" fill="#434953"/>
+  <rect x="20" y="88" width="12" height="4" rx="2" fill="#6ff3bd"/>
+  <use xlink:href="#vent" x="100" y="85"/>
+  <use xlink:href="#vent" x="108" y="85"/>
+
+  <g clip-path="url(#on-drive)">
+    <g fill="#292536" opacity=".4" filter="url(#cast)" transform="translate(0 6)">
+      <use xlink:href="#handle"/>
+      <use xlink:href="#collar"/>
+      <use xlink:href="#band"/>
+      <use xlink:href="#bristles"/>
+    </g>
+  </g>
+
+  <use xlink:href="#handle" y="3" fill="#884619"/>
+  <use xlink:href="#handle" fill="#ffc683"/>
+  <g clip-path="url(#wood)">
+    <use xlink:href="#handle" y="1.8" fill="#c9792b"/>
+  </g>
+  <use xlink:href="#collar" y="2" fill="#cf850c"/>
+  <use xlink:href="#collar" fill="#fff4a2"/>
+  <g clip-path="url(#on-collar)">
+    <use xlink:href="#collar" y="2" fill="#ffda36"/>
+  </g>
+
+  <use xlink:href="#ends" fill="#c9820c"/>
+  <use xlink:href="#bristles" fill="url(#straw)"/>
+  <g clip-path="url(#on-brush)">
+    <path fill="#fff4ab" d="M56 52C64.5 56.2 70 73.6 97 79L100 79.5V81.5C70 75.6 64.5 58.2 56 54Z"/>
+    <path fill="#f5b71c" d="M42.4 77.4C41.9 83.3 42.76 89.46 44.88 94.59C43.9 88.8 43.1 83 42.4 77.4Z
+      M49.5 74C49.75 81.2 52.52 88.64 56.32 93.82C53.6 87.4 51.22 80.4 49.5 74Z
+      M54.7 69.5C55.05 75.5 57.7 81.5 61.68 85.62C59.13 80.4 56.6 75.4 54.7 69.5Z
+      M65.9 67.6C67.2 73.3 70.65 78.95 75.9 82.43C71.75 77.29 68.81 73 65.9 67.6Z"/>
+    <use xlink:href="#band" y="4" fill="#e9ac1c"/>
+  </g>
+
+  <use xlink:href="#band-depth" fill="#9e1827"/>
+  <use xlink:href="#band" fill="#ff8f82"/>
+  <g clip-path="url(#on-band)">
+    <use xlink:href="#band" y="1.7" fill="#ec3640"/>
+  </g>
+</svg>

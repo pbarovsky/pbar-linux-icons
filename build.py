@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Сборка темы pbar_icons.
 
-  - цветные значки (apps, mimetypes, places) — Neuwaita
+  - цветные значки (apps, mimetypes, places, status) — Neuwaita
   - папки (все цвета и типы) — MacTahoe-dark / MacTahoe
   - архивы (zip, tar, 7z, rar…) — MacTahoe
   - symbolic / трей / стрелки / точки — Papirus-Dark
@@ -74,7 +74,7 @@ def add_dir(rel: str, **params):
 CTX = {"apps": "Applications", "mimetypes": "MimeTypes", "places": "Places",
        "status": "Status", "emblems": "Emblems", "actions": "Actions",
        "devices": "Devices", "categories": "Categories"}
-for cat in ("apps", "mimetypes", "places"):
+for cat in ("apps", "mimetypes", "places", "status"):
     rel = f"scalable/{cat}"
     dst = add_dir(rel, Context=CTX[cat], Size="128", MinSize="8", MaxSize="512", Type="Scalable")
     for f in (NEUWAITA / rel).iterdir():

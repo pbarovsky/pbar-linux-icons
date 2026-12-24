@@ -1,0 +1,43 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="wall">
+      <stop stop-color="#84778b"/>
+      <stop offset=".3" stop-color="#84778b"/>
+      <stop offset=".5" stop-color="#a89bb0"/>
+      <stop offset=".7" stop-color="#84778b"/>
+      <stop offset="1" stop-color="#84778b"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#fcf8ff"/>
+      <stop offset="1" stop-color="#cfc4d5"/>
+    </linearGradient>
+    <linearGradient id="disc" x2=".75" y2="1">
+      <stop stop-color="#7b4887"/>
+      <stop offset="1" stop-color="#4a2054"/>
+    </linearGradient>
+    <linearGradient id="core" x2=".72" y2="1">
+      <stop stop-color="#34103c"/>
+      <stop offset="1" stop-color="#60316a"/>
+    </linearGradient>
+    <linearGradient id="silver" x2=".45" y2="1">
+      <stop stop-color="#f6f3f8"/>
+      <stop offset="1" stop-color="#d4cddb"/>
+    </linearGradient>
+    <path id="key" fill-rule="evenodd" d="M36 59a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z
+      M55 45.5Q55 42.7 57.5 44.2L79.5 57.4Q82 59 79.5 60.6L57.5 73.8Q55 75.3 55 72.5Z"/>
+    <clipPath id="front"><use xlink:href="#key" clip-rule="evenodd"/></clipPath>
+    <filter id="shade" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+  </defs>
+  <path d="M9 60a55 55 0 0 1 110 0v8a55 55 0 0 1-110 0Z" fill="url(#wall)"/>
+  <circle cx="64" cy="60" r="55" fill="url(#rim)"/>
+  <circle cx="64" cy="60" r="52" fill="url(#disc)"/>
+  <circle cx="68.25" cy="55.75" r="39" fill="url(#core)"/>
+  <use xlink:href="#key" y="3.75" fill="#1b0625" opacity=".34" filter="url(#shade)"/>
+  <use xlink:href="#key" y="2" fill="#a297af"/>
+  <use xlink:href="#key" fill="#ffffff"/>
+  <g clip-path="url(#front)">
+    <use xlink:href="#key" y="1.25" fill="url(#silver)"/>
+  </g>
+</svg>

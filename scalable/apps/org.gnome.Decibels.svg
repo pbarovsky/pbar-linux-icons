@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="edge">
+      <stop stop-color="#ce3343"/>
+      <stop offset=".12" stop-color="#ff8171"/>
+      <stop offset=".25" stop-color="#e65359"/>
+      <stop offset=".55" stop-color="#b04b97"/>
+      <stop offset=".86" stop-color="#6154cb"/>
+      <stop offset=".95" stop-color="#8779ef"/>
+      <stop offset="1" stop-color="#5042b5"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eeeeef"/>
+    </linearGradient>
+    <linearGradient id="wave">
+      <stop stop-color="#f04747"/>
+      <stop offset=".5" stop-color="#be519e"/>
+      <stop offset="1" stop-color="#5759e7"/>
+    </linearGradient>
+    <linearGradient id="highlight">
+      <stop stop-color="#ff9e90"/>
+      <stop offset=".5" stop-color="#ef9bd0"/>
+      <stop offset="1" stop-color="#b7baff"/>
+    </linearGradient>
+    <linearGradient id="depth">
+      <stop stop-color="#bb1e33"/>
+      <stop offset=".5" stop-color="#8f306f"/>
+      <stop offset="1" stop-color="#4331b8"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.35"/>
+    </filter>
+    <path id="play" d="M17 23.05A16 16 0 0 1 41 9.19L105 46.14A16 16 0 0 1 105 73.86L41 110.81A16 16 0 0 1 17 96.95Z"/>
+    <clipPath id="front"><use xlink:href="#play"/></clipPath>
+    <path id="audio" d="M30 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z
+      M38 55.5a4.5 4.5 0 0 1 9 0v7a4.5 4.5 0 0 1-9 0Z
+      M50.5 37.5a4.5 4.5 0 0 1 9 0v43a4.5 4.5 0 0 1-9 0Z
+      M63 49.5a4.5 4.5 0 0 1 9 0v19a4.5 4.5 0 0 1-9 0Z
+      M80 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z
+      M92.5 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z"/>
+    <clipPath id="inside"><use xlink:href="#audio"/></clipPath>
+    <clipPath id="upper"><use xlink:href="#audio" y="-1.6"/></clipPath>
+  </defs>
+
+  <path fill="url(#edge)" d="M17 60H113V68A16 16 0 0 1 105 81.86L41 118.81A16 16 0 0 1 17 104.95Z"/>
+  <use xlink:href="#play" fill="#e0e0e3"/>
+  <g clip-path="url(#front)">
+    <use xlink:href="#play" fill="none" stroke="url(#rim)" stroke-width="4.4"/>
+    <use xlink:href="#audio" y="3.25" fill="#38293d" opacity=".28" filter="url(#shadow)"/>
+  </g>
+  <use xlink:href="#audio" fill="url(#depth)"/>
+  <g clip-path="url(#inside)">
+    <g clip-path="url(#upper)">
+      <use xlink:href="#audio" fill="url(#highlight)"/>
+      <use xlink:href="#audio" y="1.6" fill="url(#wave)"/>
+    </g>
+  </g>
+</svg>

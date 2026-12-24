@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="wall">
+      <stop stop-color="#811d29"/>
+      <stop offset=".05" stop-color="#b4313d"/>
+      <stop offset=".1" stop-color="#881e2c"/>
+      <stop offset=".9" stop-color="#881e2c"/>
+      <stop offset=".95" stop-color="#b4313d"/>
+      <stop offset="1" stop-color="#811d29"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#ffb0ac"/>
+      <stop offset="1" stop-color="#ed6469"/>
+    </linearGradient>
+    <path id="blade" d="M-2-2C-8.5-10-7-17.6-3-18.4Q1-19.1 4.5-18.1C6-17.7 6.2-16.5 5-15.6C.6-12.2-1.1-8 .1-3Z"/>
+    <g id="fan">
+      <circle cy="1.5" r="22" fill="#e76469"/>
+      <circle r="22" fill="#302d3d"/>
+      <g fill="#858294">
+        <use xlink:href="#blade"/>
+        <use xlink:href="#blade" transform="rotate(60)"/>
+        <use xlink:href="#blade" transform="rotate(120)"/>
+        <use xlink:href="#blade" transform="rotate(180)"/>
+        <use xlink:href="#blade" transform="rotate(240)"/>
+        <use xlink:href="#blade" transform="rotate(300)"/>
+      </g>
+      <circle r="6" fill="#575365"/>
+    </g>
+  </defs>
+
+  <path fill="#413b49" d="M30 92H96V99H49V98H44V99H30Z"/>
+  <path fill="#edb655" d="M30 99H44V103Q44 105 42 105H32Q30 105 30 103ZM49 99H96V103Q96 105 94 105H51Q49 105 49 103Z"/>
+  <rect x="11" y="35" width="110" height="60" rx="10" fill="url(#wall)"/>
+  <rect x="11" y="28" width="110" height="60" rx="10" fill="url(#rim)"/>
+  <rect x="13" y="30" width="106" height="56" rx="8" fill="#cf3945"/>
+  <path fill="#a62e3c" d="M13 46H119V70H13Z"/>
+  <path fill="#dc636c" d="M119 46H121V70H119Z"/>
+  <use xlink:href="#fan" x="41.5" y="58"/>
+  <use xlink:href="#fan" x="91.5" y="58"/>
+
+  <path fill="#6b6775" d="M6 24H12Q14 24 14 26V108Q14 110 12 110H10Q8 110 8 108V30H6Q4 30 4 28V26Q4 24 6 24Z"/>
+  <path fill="#b5b4bf" d="M6 24H12V105Q12 107 10 107H8V28H6Q4 28 4 26T6 24Z"/>
+</svg>

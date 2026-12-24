@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="wall">
+      <stop stop-color="#b73560"/>
+      <stop offset=".05" stop-color="#d85780"/>
+      <stop offset=".12" stop-color="#b73560"/>
+      <stop offset=".3" stop-color="#b73560"/>
+      <stop offset=".5" stop-color="#d85780"/>
+      <stop offset=".7" stop-color="#b73560"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#fee4ea"/>
+      <stop offset="1" stop-color="#f795af"/>
+    </linearGradient>
+    <path id="bubble" d="M9 60A55 55 0 1 1 40 109.49Q37 108 33 109L19 112.75Q10 115 10 107Q10 105.5 10.5 103.5L14.5 88.5Q15.5 85 14 82.91A55 55 0 0 1 9 60Z"/>
+    <clipPath id="face"><use xlink:href="#bubble"/></clipPath>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+    <path id="v" d="M28.8 38.5C26.5 33.6 29.7 29.3 34.7 28.6
+      C39.5 28 43.5 31 45.4 35L50.7 46.5Q51.5 48.3 51.9 46.3L54.7 32.7
+      C55.6 28.3 59.4 23.9 64.7 23.4C70.6 22.6 73.6 26.4 72.4 31.2
+      L64.2 64C63 68.9 58.6 72.8 53.7 73.5C48.7 74.2 44.4 71.7 42.4 67.5Z"/>
+    <clipPath id="v-inside"><use xlink:href="#v"/></clipPath>
+    <clipPath id="v-above"><use xlink:href="#v" y="-1.8"/></clipPath>
+    <path id="c" d="M85.8 80.8A6.9 6.9 0 0 1 93.2 92.45
+      C78.2 102 57.5 90.8 57.5 72.5C57.5 59.2 68 48.8 80.8 48.8
+      C89.1 48.8 96.6 53.1 100.9 60.3A6.9 6.9 0 0 1 89 67.3
+      C87.2 64.3 84.2 62.6 80.8 62.6C75.5 62.6 71.3 67.1 71.3 72.5
+      C71.3 80.1 79.4 84.8 85.8 80.8Z"/>
+    <clipPath id="c-inside"><use xlink:href="#c"/></clipPath>
+    <clipPath id="c-above"><use xlink:href="#c" y="-1.8"/></clipPath>
+  </defs>
+  <path fill="url(#wall)" d="M9 60H119V68A55 55 0 0 1 40 117.49Q37 116 33 117L19 120.75Q10 123 10 115V107L16 84L14 90.91A55 55 0 0 1 9 68Z"/>
+  <use xlink:href="#bubble" fill="#eb7396"/>
+  <g clip-path="url(#face)">
+    <use xlink:href="#bubble" fill="none" stroke="url(#rim)" stroke-width="4.6"/>
+    <use xlink:href="#v" y="3.8" fill="#651639" opacity=".42" filter="url(#shadow)"/>
+    <use xlink:href="#v" fill="#e5bccc"/>
+    <g clip-path="url(#v-inside)">
+      <g clip-path="url(#v-above)">
+        <use xlink:href="#v" fill="#ffffff"/>
+        <use xlink:href="#v" y="1.8" fill="#fff0f5"/>
+      </g>
+    </g>
+    <use xlink:href="#c" y="3.8" fill="#651639" opacity=".42" filter="url(#shadow)"/>
+    <use xlink:href="#c" fill="#160f1a"/>
+    <g clip-path="url(#c-inside)">
+      <g clip-path="url(#c-above)">
+        <use xlink:href="#c" fill="#554552"/>
+        <use xlink:href="#c" y="1.8" fill="#29232e"/>
+      </g>
+    </g>
+  </g>
+</svg>

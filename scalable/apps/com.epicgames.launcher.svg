@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="wall">
+      <stop stop-color="#23242a"/>
+      <stop offset=".06" stop-color="#41424b"/>
+      <stop offset=".12" stop-color="#23242a"/>
+      <stop offset=".5" stop-color="#41424b"/>
+      <stop offset=".88" stop-color="#23242a"/>
+      <stop offset=".94" stop-color="#41424b"/>
+      <stop offset="1" stop-color="#23242a"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#676a72"/>
+      <stop offset="1" stop-color="#34363e"/>
+    </linearGradient>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop stop-color="#f6f6f7"/>
+      <stop offset="1" stop-color="#e0e2e7"/>
+    </linearGradient>
+    <path id="shield" d="M24 5H104Q114 5 114 15V88Q114 95.5 107.5 98.25L68 115Q64 116.7 60 115L20.5 98.25Q14 95.5 14 88V15Q14 5 24 5Z"/>
+    <path id="epic" fill-rule="evenodd" d="
+      M26 20H42.5V26.25H33.25V38.5H42V44.75H33.25V57.75H42.5V64H26Z
+      M46.5 20H58Q66.5 20 66.5 28.5V40Q66.5 48.5 58 48.5H53.75V64H46.5Z
+      M53.75 26V42.5H56.75Q59.25 42.5 59.25 39.75V28.75Q59.25 26 56.75 26Z
+      M70.25 20H77.5V64H70.25Z
+      M102 37H94.75V28.25Q94.75 25.5 92 25.5H91.5Q88.75 25.5 88.75 28.25V55.75Q88.75 58.5 91.5 58.5H92Q94.75 58.5 94.75 55.75V46H102V56Q102 64.5 93.5 64.5H90Q81.5 64.5 81.5 56V28Q81.5 19.5 90 19.5H93.5Q102 19.5 102 28Z"/>
+    <path id="games" fill-rule="evenodd" d="
+      M40.25 74.75L37.75 77.55Q36.1 76 34.05 76C28.95 76 28.65 84.5 34.3 84.5Q35.9 84.5 36.9 83.8V81.9H33.8V79H40.65V85.6Q37.8 87.95 34.1 87.95C23.3 87.95 23.5 72.5 34 72.5Q37.85 72.5 40.25 74.75Z
+      M41.9 87.5L48.1 72.8H52.1L58.3 87.5H54.05L53.02 84.85H47.03L46 87.5Z
+      M48.2 81.8H51.85L50.02 77.25Z
+      M60 87.5V73H64.25L67.75 78.65L71.25 73H75.5V87.5H71.5V79.1L67.75 84.8L64 79.1V87.5Z
+      M78 73H88.55V76.35H82V78.6H87.7V81.75H82V84.15H88.6V87.5H78Z
+      M102 74.75L100 77.5Q97.9 76 95.95 76C93.8 76 93.8 77.8 95.95 78.25L98 78.8C104.9 80.4 103.25 87.85 96.65 87.85Q92.95 87.85 90.4 85.4L92.45 82.75Q94.45 84.5 96.9 84.5C99.35 84.5 99.35 82.7 97.15 82.2L95.2 81.7C88.2 80.1 89.7 72.65 96.2 72.65Q99.6 72.65 102 74.75Z"/>
+    <path id="tip" d="M47 99H81L64 106Z"/>
+  </defs>
+  <use xlink:href="#shield" y="7" fill="url(#wall)"/>
+  <use xlink:href="#shield" fill="url(#rim)"/>
+  <path fill="url(#face)" d="M24 7.25H104Q111.75 7.25 111.75 15V88Q111.75 94 106.62 96.18L67.12 112.93Q64 114.25 60.88 112.93L21.38 96.18Q16.25 94 16.25 88V15Q16.25 7.25 24 7.25Z"/>
+  <g fill="#ffffff">
+    <use xlink:href="#epic" y="1.5"/>
+    <use xlink:href="#games" y=".8"/>
+    <use xlink:href="#tip" y="1.25"/>
+  </g>
+  <g fill="#222329">
+    <use xlink:href="#epic"/>
+    <use xlink:href="#games"/>
+    <use xlink:href="#tip"/>
+  </g>
+</svg>

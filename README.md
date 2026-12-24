@@ -6,7 +6,7 @@
 
 | Что | Откуда |
 |---|---|
-| Иконки приложений и типов файлов | [Neuwaita](https://github.com/RusticBard/Neuwaita) |
+| Иконки приложений и типов файлов, значки ProtonVPN в трее | [Neuwaita](https://github.com/codebyfog/Neuwaita) (продолжение [Neuwaita от RusticBard](https://github.com/RusticBard/Neuwaita)) |
 | Папки, включая цветные и тематические | [MacTahoe](https://github.com/vinceliuice/MacTahoe-icon-theme) |
 | Иконки архивов (zip, tar, 7z, rar и др.) | MacTahoe |
 | Иконки Nautilus и Dolphin | голубая папка MacTahoe |
@@ -91,10 +91,23 @@ git -C ~/.local/share/icons/pbar_icons pull
 
 Для сборки нужны Python 3 и установленные исходные темы. Пути к ним указаны в начале `build.py`:
 
-- `~/.local/share/icons/Neuwaita`
+- `~/.local/share/icons/Neuwaita`: светлый вариант, тёмный (`Neuwaita-Dark`) не используется
 - `~/.local/share/icons/MacTahoe` и `~/.local/share/icons/MacTahoe-dark`
 - `~/.local/share/icons/Papirus-Dark`
 - `/usr/share/icons/breeze-dark`
+
+Neuwaita удобно держать git-клоном прямо в каталоге тем:
+
+```
+git clone https://github.com/codebyfog/Neuwaita.git ~/.local/share/icons/Neuwaita
+```
+
+Чтобы взять свежие иконки Neuwaita, обновите клон и пересоберите тему:
+
+```
+git -C ~/.local/share/icons/Neuwaita pull
+./build.py
+```
 
 Запуск:
 
@@ -111,3 +124,5 @@ KDE ищет иконку сначала целиком внутри основ�
 ## Лицензия
 
 Neuwaita, MacTahoe и Papirus распространяются под GNU GPL v3, поэтому эта тема тоже распространяется под GPL v3 (см. `LICENSE`). Авторские права на иконки принадлежат авторам исходных тем.
+
+Многие иконки приложений — это перерисованные логотипы сторонних программ и сервисов. Логотипы, названия и товарные знаки принадлежат их владельцам и используются только для того, чтобы обозначить соответствующие приложения. Лицензия GPL v3 распространяется на саму тему, но не на чужие товарные знаки.

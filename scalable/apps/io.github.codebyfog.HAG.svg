@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="violet" gradientUnits="userSpaceOnUse" x1="47" y1="26" x2="88" y2="91">
+      <stop stop-color="#a14ce9"/>
+      <stop offset=".6" stop-color="#822dc9"/>
+      <stop offset="1" stop-color="#691fae"/>
+    </linearGradient>
+    <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="66" y1="12" x2="66" y2="78">
+      <stop stop-color="#d6a5ff"/>
+      <stop offset="1" stop-color="#ad68ec" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="brim" x2="0" y2="1">
+      <stop stop-color="#7c2ac0"/>
+      <stop offset="1" stop-color="#9b49df"/>
+    </linearGradient>
+    <linearGradient id="wall">
+      <stop stop-color="#622396"/>
+      <stop offset=".26" stop-color="#6d2aa6"/>
+      <stop offset=".85" stop-color="#491675"/>
+      <stop offset="1" stop-color="#56208e"/>
+    </linearGradient>
+    <path id="hat" d="M28 85C41 50 50 12 83 12C96 12 105 20 105 29
+      C105 37 100 43 93 43C89 43 87 41 87 39C87 33 96 39 96 31
+      C96 28 93.5 26 90 26C82 26 78 34 83 47L98 85C83 92 43 92 28 85Z"/>
+    <radialGradient id="shade" gradientUnits="userSpaceOnUse" cx="63" cy="85" r="37" gradientTransform="translate(0 61.2) scale(1 .28)">
+      <stop stop-color="#3e046e" stop-opacity=".65"/>
+      <stop offset=".58" stop-color="#40036c" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#41056c" stop-opacity="0"/>
+    </radialGradient>
+    <path id="prompt" d="M46.9 59.8a3.5 3.5 0 0 1 4.2-5.6l14 10.5a3.5 3.5 0 0 1 0 5.6l-14 10.5a3.5 3.5 0 0 1-4.2-5.6l10.27-7.7Z
+      M71 74.5h11a3.5 3.5 0 0 1 0 7H71a3.5 3.5 0 0 1 0-7Z"/>
+  </defs>
+
+  <path fill="url(#wall)" d="M8 97H120V99C120 109 95 116 64 116S8 109 8 99Z"/>
+  <path fill="url(#brim)" d="M8 97C8 92 17 87.6 28 85H98C111 87.6 120 92 120 97C120 103 94 108 64 108S8 103 8 97Z"/>
+  <path fill="#c688fa" d="M8 97C8 103 34 108 64 108S120 103 120 97C116 102 92 106 64 106S12 102 8 97Z"/>
+  <path fill="url(#shade)" d="M28 85H98C96 101 30 101 28 85Z"/>
+  <path fill="#501686" d="M105 29V31.5C105 39.5 100 45.5 93 45.5C89 45.5 87 43.5 87 41.5V39L100 40V20H77V42H81C80 33 84 28.5 90 28.5Q96 28.5 96 33.5L100 29Z"/>
+  <use xlink:href="#hat" fill="url(#violet)"/>
+  <path fill="url(#light)" d="M28 85C41 50 50 12 83 12C96 12 105 20 105 29
+    C105 21.5 96 14.2 83 14.2C52.5 14.2 42.3 54 28 85Z"/>
+  <path fill="#c484f6" d="M87 39C87 33 96 39 96 31C97 40 89 36 87 40Z"/>
+  <use xlink:href="#prompt" y="2" fill="#501486"/>
+  <use xlink:href="#prompt" fill="#fff2d9"/>
+</svg>

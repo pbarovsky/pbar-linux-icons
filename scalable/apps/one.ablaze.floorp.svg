@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="wall" x2="1">
+      <stop offset="0" stop-color="#37229d"/>
+      <stop offset="0.15" stop-color="#2b1d97"/>
+      <stop offset="0.195" stop-color="#3529a9"/>
+      <stop offset="0.25" stop-color="#5346c9"/>
+      <stop offset="0.29" stop-color="#3f33b2"/>
+      <stop offset="0.356" stop-color="#261a96"/>
+      <stop offset="0.644" stop-color="#231c96"/>
+      <stop offset="0.71" stop-color="#3639b9"/>
+      <stop offset="0.75" stop-color="#4958d6"/>
+      <stop offset="0.805" stop-color="#2c32ad"/>
+      <stop offset="0.85" stop-color="#202798"/>
+      <stop offset="1" stop-color="#272da4"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1e5ff"/>
+      <stop offset="0.19" stop-color="#c5a6ff"/>
+      <stop offset="0.49" stop-color="#9275f7"/>
+      <stop offset="1" stop-color="#6378f9"/>
+    </linearGradient>
+    <linearGradient id="iris" x1=".15" y1=".05" x2=".85" y2=".95">
+      <stop offset="0" stop-color="#973ff0"/>
+      <stop offset="0.45" stop-color="#6d28ed"/>
+      <stop offset="0.77" stop-color="#4536f0"/>
+      <stop offset="1" stop-color="#1659f1"/>
+    </linearGradient>
+    <linearGradient id="pearl" x2="0" y2="1">
+      <stop offset="0" stop-color="#fafbff"/>
+      <stop offset="0.43" stop-color="#f3f2ff"/>
+      <stop offset="1" stop-color="#c9d2fc"/>
+    </linearGradient>
+    <linearGradient id="lip" x2="0" y2="1">
+      <stop offset="0" stop-color="#a3b0eb"/>
+      <stop offset="1" stop-color="#7c8eda"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1=".25" y1="0" x2=".75" y2="1">
+      <stop offset="0" stop-color="#491eaa"/>
+      <stop offset="0.48" stop-color="#2c178c"/>
+      <stop offset="1" stop-color="#191c88"/>
+    </linearGradient>
+    <path id="face" d="M44.4 9H83.6C89.67 9 95.28 12.24 98.32 17.5L117.95 51.5C120.99 56.76 120.99 63.24 117.95 68.5L98.32 102.5C95.28 107.76 89.67 111 83.6 111H44.4C38.33 111 32.72 107.76 29.68 102.5L10.05 68.5C7.01 63.24 7.01 56.76 10.05 51.5L29.68 17.5C32.72 12.24 38.33 9 44.4 9Z"/>
+    <clipPath id="inside"><use xlink:href="#face"/></clipPath>
+    <path id="mark" d="M46.2 22H81.8C84.46 22 86.82 23.35 88.15 25.65L93.33 34.62C94.21 36.15 93.43 37.5 91.67 37.5H50C48.9 37.5 48 38.4 48 39.5V52C48 53.1 48.9 54 50 54H102.67C103.84 54 104.84 54.53 105.5 55.66C106.84 57.98 106.84 60.78 105.5 63.1L102.65 68.04C102.12 68.95 101.2 69.5 100.12 69.5H50C48.9 69.5 48 70.4 48 71.5V94.5C48 95.88 46.88 97 45.5 97C43.18 97 40.98 95.57 39.85 93.6L22.47 63.5C21.04 61.03 21.04 57.97 22.47 55.5L39.85 25.65C41.18 23.35 43.54 22 46.2 22Z"/>
+    <clipPath id="cap"><use xlink:href="#mark"/></clipPath>
+    <clipPath id="bevel"><use xlink:href="#mark" y="-2.25"/></clipPath>
+    <path id="recess" d="M45 33H88.8L103.81 59H45ZM45 64H103.5L86.61 93.25C85.99 94.32 84.84 95 83.6 95H45Z"/>
+  </defs>
+
+  <path fill="url(#wall)" d="M7.77 60H120.23V68C120.23 70.93 119.47 73.87 117.95 76.5L98.32 110.5C95.28 115.76 89.67 119 83.6 119H44.4C38.33 119 32.72 115.76 29.68 110.5L10.05 76.5C8.53 73.87 7.77 70.93 7.77 68Z"/>
+  <use xlink:href="#face" fill="url(#rim)"/>
+  <g clip-path="url(#inside)">
+    <use xlink:href="#face" y="2.1" fill="url(#iris)"/>
+    <use xlink:href="#face" fill="none" stroke="url(#rim)" stroke-width="2.7" opacity=".34"/>
+  </g>
+
+  <g transform="translate(0 1.5)">
+    <use xlink:href="#recess" fill="url(#indigo)"/>
+    <use xlink:href="#mark" fill="url(#lip)"/>
+    <g clip-path="url(#cap)">
+      <g clip-path="url(#bevel)">
+        <use xlink:href="#mark" fill="#fff"/>
+        <use xlink:href="#mark" y="1.75" fill="url(#pearl)"/>
+      </g>
+    </g>
+  </g>
+</svg>

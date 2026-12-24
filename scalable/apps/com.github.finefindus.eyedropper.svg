@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="wall">
+      <stop stop-color="#35333f"/>
+      <stop offset=".05" stop-color="#595664"/>
+      <stop offset=".1" stop-color="#393744"/>
+      <stop offset=".9" stop-color="#393744"/>
+      <stop offset=".95" stop-color="#595664"/>
+      <stop offset="1" stop-color="#35333f"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#b1afba"/>
+      <stop offset="1" stop-color="#73717e"/>
+    </linearGradient>
+    <linearGradient id="tray" x2="0" y2="1">
+      <stop stop-color="#656371"/>
+      <stop offset="1" stop-color="#514f5c"/>
+    </linearGradient>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".18"/>
+      <stop offset=".72" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#311732" stop-opacity=".09"/>
+    </linearGradient>
+    <linearGradient id="glass">
+      <stop stop-color="#e5eff5"/>
+      <stop offset=".23" stop-color="#bfd6e7"/>
+      <stop offset=".56" stop-color="#e6f4ff"/>
+      <stop offset="1" stop-color="#9cb2cd"/>
+    </linearGradient>
+    <linearGradient id="neck" x2="0" y2="1">
+      <stop stop-color="#171924" stop-opacity=".53"/>
+      <stop offset="1" stop-color="#171924" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ink" x2="0" y2="1">
+      <stop stop-color="#19cdf8"/>
+      <stop offset=".6" stop-color="#1c9cf4"/>
+      <stop offset="1" stop-color="#275bea"/>
+    </linearGradient>
+    <radialGradient id="rubber" cx=".34" cy=".27" r=".72">
+      <stop stop-color="#625e71"/>
+      <stop offset=".65" stop-color="#363346"/>
+      <stop offset="1" stop-color="#242132"/>
+    </radialGradient>
+    <linearGradient id="collar">
+      <stop stop-color="#302d3e"/>
+      <stop offset=".28" stop-color="#686574"/>
+      <stop offset=".7" stop-color="#353145"/>
+      <stop offset="1" stop-color="#272435"/>
+    </linearGradient>
+    <filter id="contact" x="-40%" y="-30%" width="180%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.3"/>
+    </filter>
+    <rect id="palette" x="9" y="24" width="110" height="89" rx="11"/>
+    <clipPath id="on-palette"><use xlink:href="#palette"/></clipPath>
+    <clipPath id="well"><circle r="13.5"/></clipPath>
+    <g id="swatch">
+      <circle cy="1.6" r="13.5" fill="#918f9d"/>
+      <circle r="13.5"/>
+      <g clip-path="url(#well)">
+        <circle cy="3.5" r="13.5" fill="currentColor"/>
+        <circle cy="3.5" r="13.5" fill="url(#paint)"/>
+      </g>
+    </g>
+    <path id="tube" d="M16 43H44V97C44 105 37 109 35.5 122Q35.3 124 33.5 124H26.5Q24.7 124 24.5 122C23 109 16 105 16 97Z"/>
+    <clipPath id="in-tube"><use xlink:href="#tube"/></clipPath>
+    <path id="liquid" d="M20 72C25 64 28 76 32 67Q35 60 40 63V97C40 104 34 108 32 120H28C26 108 20 104 20 97Z"/>
+    <clipPath id="in-liquid"><use xlink:href="#liquid"/></clipPath>
+    <path id="bulb" d="M16 38V18a14 14 0 0 1 28 0V38Z"/>
+    <clipPath id="on-grip"><use xlink:href="#grip"/></clipPath>
+    <rect id="grip" x="9" y="34" width="42" height="11" rx="3.5"/>
+  </defs>
+
+  <use xlink:href="#palette" fill="url(#wall)"/>
+  <rect x="9" y="24" width="110" height="80" rx="11" fill="url(#rim)"/>
+  <rect x="11" y="26" width="106" height="76" rx="9" fill="url(#tray)"/>
+  <use xlink:href="#swatch" x="66.5" y="46.5" fill="#aaa6af" color="#f6f5f4"/>
+  <use xlink:href="#swatch" x="98.5" y="46.5" fill="#186b9a" color="#32bdf8"/>
+  <use xlink:href="#swatch" x="66.5" y="80.5" fill="#941556" color="#e31892"/>
+  <use xlink:href="#swatch" x="98.5" y="80.5" fill="#af7404" color="#ffca1b"/>
+
+  <g clip-path="url(#on-palette)">
+    <g filter="url(#contact)" fill="#100e1b" opacity=".55">
+      <use xlink:href="#bulb" y="5"/>
+      <use xlink:href="#grip" y="6"/>
+      <use xlink:href="#tube" y="4"/>
+    </g>
+  </g>
+  <use xlink:href="#tube" fill="url(#glass)"/>
+  <g clip-path="url(#in-tube)">
+    <path d="M20 44H40V76H20Z" fill="#58657b" opacity=".48"/>
+    <use xlink:href="#liquid" fill="url(#ink)"/>
+    <g clip-path="url(#in-liquid)">
+      <path d="M19 73.6L20 72C25 64 28 76 32 67Q35 60 40 63L41 63.6" fill="none" stroke="#8df6ff" stroke-width="3"/>
+      <path d="M19 61H32V95Q32 107 21 106Z" fill="#fff" opacity=".16"/>
+    </g>
+    <rect x="21" y="43" width="4" height="57" rx="2" fill="#fff" opacity=".51"/>
+    <path d="M16 46H44V55H16Z" fill="url(#neck)"/>
+  </g>
+  <use xlink:href="#bulb" fill="#93909e"/>
+  <use xlink:href="#bulb" y="2" fill="url(#rubber)"/>
+  <rect x="9" y="36" width="42" height="12" rx="3.5" fill="#1d1a29"/>
+  <use xlink:href="#grip" fill="url(#collar)"/>
+  <g clip-path="url(#on-grip)">
+    <use xlink:href="#grip" fill="#ffffff" opacity=".28"/>
+    <use xlink:href="#grip" y="2" fill="url(#collar)"/>
+  </g>
+</svg>
