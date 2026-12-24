@@ -1,41 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="wall">
-      <stop offset="0" stop-color="#3934a3"/>
-      <stop offset="0.05" stop-color="#554bd5"/>
-      <stop offset="0.11" stop-color="#3934a3"/>
-      <stop offset="0.89" stop-color="#992c72"/>
-      <stop offset="0.95" stop-color="#c1438d"/>
-      <stop offset="1" stop-color="#992c72"/>
+      <stop offset="0" stop-color="#3934a3" />
+      <stop offset="0.05" stop-color="#554bd5" />
+      <stop offset="0.11" stop-color="#3934a3" />
+      <stop offset="0.89" stop-color="#992c72" />
+      <stop offset="0.95" stop-color="#c1438d" />
+      <stop offset="1" stop-color="#992c72" />
     </linearGradient>
     <linearGradient id="rim" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#bea9ff"/>
-      <stop offset="0.57" stop-color="#e492dc"/>
-      <stop offset="1" stop-color="#ffa1bb"/>
+      <stop offset="0" stop-color="#bea9ff" />
+      <stop offset="0.57" stop-color="#e492dc" />
+      <stop offset="1" stop-color="#ffa1bb" />
     </linearGradient>
     <linearGradient id="face" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#514fe0"/>
-      <stop offset="0.42" stop-color="#8b4cc9"/>
-      <stop offset="1" stop-color="#f44179"/>
+      <stop offset="0" stop-color="#514fe0" />
+      <stop offset="0.42" stop-color="#8b4cc9" />
+      <stop offset="1" stop-color="#f44179" />
     </linearGradient>
     <linearGradient id="lip" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#332c97"/>
-      <stop offset="1" stop-color="#a0235b"/>
+      <stop offset="0" stop-color="#332c97" />
+      <stop offset="1" stop-color="#a0235b" />
     </linearGradient>
-    <clipPath id="film">
-      <path clip-rule="evenodd" d="M8 16H120V104H8Z M18 27h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 46h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 65h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 84h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 27h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 46h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 65h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 84h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z"/>
-    </clipPath>
-    <path id="play" d="M-12-14.5Q-12-20-7.2-17.2L17-3.1Q22.3 0 17 3.1L-7.2 17.2Q-12 20-12 14.5Z"/>
-  </defs>
+    <path id="play" d="M-12-14.5Q-12-20-7.2-17.2L17-3.1Q22.3 0 17 3.1L-7.2 17.2Q-12 20-12 14.5Z" />
+  <linearGradient x1="0" y1="1" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(112 0 0 88 8 16)" id="rim-cb1"><stop offset="0" stop-color="#bea9ff" />
+      <stop offset="0.57" stop-color="#e492dc" />
+      <stop offset="1" stop-color="#ffa1bb" />
+    </linearGradient><linearGradient x1="0" y1="1" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(108 0 0 84 10 18)" id="face-cb2"><stop offset="0" stop-color="#514fe0" />
+      <stop offset="0.42" stop-color="#8b4cc9" />
+      <stop offset="1" stop-color="#f44179" />
+    </linearGradient><linearGradient x1="0" y1="1" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(96 0 0 67 16 25)" id="lip-cb3"><stop offset="0" stop-color="#332c97" />
+      <stop offset="1" stop-color="#a0235b" />
+    </linearGradient></defs>
 
-  <path fill="url(#wall)" d="M8 95H120V101Q120 112 109 112H19Q8 112 8 101Z"/>
-  <g clip-path="url(#film)">
-    <rect x="8" y="16" width="112" height="88" rx="11" fill="url(#rim)"/>
-    <rect x="10" y="18" width="108" height="84" rx="9" fill="url(#face)"/>
-    <path fill="url(#lip)" d="M18 25h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 44h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 63h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 82h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 25h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 44h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 63h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 82h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z"/>
-  </g>
+  <path fill="url(#wall)" d="M8 95H120V101Q120 112 109 112H19Q8 112 8 101Z" />
+  <g>
+    <g><path d="M19 16L109 16Q113.556 16 116.778 19.222Q120 22.444 120 27L120 93Q120 97.556 116.778 100.778Q113.556 104 109 104L19 104Q14.444 104 11.222 100.778Q8 97.556 8 93L8 27Q8 22.444 11.222 19.222Q14.444 16 19 16ZM18 27Q16 27 16 29L16 35Q16 37 18 37L24 37Q26 37 26 35L26 29Q26 27 24 27ZM104 27Q102 27 102 29L102 35Q102 37 104 37L110 37Q112 37 112 35L112 29Q112 27 110 27ZM18 46Q16 46 16 48L16 54Q16 56 18 56L24 56Q26 56 26 54L26 48Q26 46 24 46ZM104 46Q102 46 102 48L102 54Q102 56 104 56L110 56Q112 56 112 54L112 48Q112 46 110 46ZM18 65Q16 65 16 67L16 73Q16 75 18 75L24 75Q26 75 26 73L26 67Q26 65 24 65ZM104 65Q102 65 102 67L102 73Q102 75 104 75L110 75Q112 75 112 73L112 67Q112 65 110 65ZM18 84Q16 84 16 86L16 92Q16 94 18 94L24 94Q26 94 26 92L26 86Q26 84 24 84ZM104 84Q102 84 102 86L102 92Q102 94 104 94L110 94Q112 94 112 92L112 86Q112 84 110 84Z" fill="url(#rim-cb1)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M19 18L109 18Q112.728 18 115.364 20.636Q118 23.272 118 27L118 93Q118 96.728 115.364 99.364Q112.728 102 109 102L19 102Q15.272 102 12.636 99.364Q10 96.728 10 93L10 27Q10 23.272 12.636 20.636Q15.272 18 19 18ZM18 27Q16 27 16 29L16 35Q16 37 18 37L24 37Q26 37 26 35L26 29Q26 27 24 27ZM104 27Q102 27 102 29L102 35Q102 37 104 37L110 37Q112 37 112 35L112 29Q112 27 110 27ZM18 46Q16 46 16 48L16 54Q16 56 18 56L24 56Q26 56 26 54L26 48Q26 46 24 46ZM104 46Q102 46 102 48L102 54Q102 56 104 56L110 56Q112 56 112 54L112 48Q112 46 110 46ZM18 65Q16 65 16 67L16 73Q16 75 18 75L24 75Q26 75 26 73L26 67Q26 65 24 65ZM104 65Q102 65 102 67L102 73Q102 75 104 75L110 75Q112 75 112 73L112 67Q112 65 110 65ZM18 84Q16 84 16 86L16 92Q16 94 18 94L24 94Q26 94 26 92L26 86Q26 84 24 84ZM104 84Q102 84 102 86L102 92Q102 94 104 94L110 94Q112 94 112 92L112 86Q112 84 110 84Z" fill="url(#face-cb2)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M18 25L24 25Q26 25 26 27L26 29Q26 27 24 27L18 27Q16 27 16 29L16 27Q16 25 18 25ZM104 25L110 25Q112 25 112 27L112 29Q112 27 110 27L104 27Q102 27 102 29L102 27Q102 25 104 25ZM18 44L24 44Q26 44 26 46L26 48Q26 46 24 46L18 46Q16 46 16 48L16 46Q16 44 18 44ZM104 44L110 44Q112 44 112 46L112 48Q112 46 110 46L104 46Q102 46 102 48L102 46Q102 44 104 44ZM18 63L24 63Q26 63 26 65L26 67Q26 65 24 65L18 65Q16 65 16 67L16 65Q16 63 18 63ZM104 63L110 63Q112 63 112 65L112 67Q112 65 110 65L104 65Q102 65 102 67L102 65Q102 63 104 63ZM18 82L24 82Q26 82 26 84L26 86Q26 84 24 84L18 84Q16 84 16 86L16 84Q16 82 18 82ZM104 82L110 82Q112 82 112 84L112 86Q112 84 110 84L104 84Q102 84 102 86L102 84Q102 82 104 82Z" fill="url(#lip-cb3)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g>
   <g transform="translate(62.5 60) scale(1.17)">
-    <use xlink:href="#play" y="2.5" fill="#6b309c"/>
-    <use xlink:href="#play" fill="#ffffff"/>
+    <use xlink:href="#play" y="2.5" fill="#6b309c" />
+    <use xlink:href="#play" fill="#ffffff" />
   </g>
 </svg>

@@ -1,49 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="wall">
-      <stop offset="0" stop-color="#296498"/>
-      <stop offset=".055" stop-color="#71acd4"/>
-      <stop offset=".12" stop-color="#296498"/>
-      <stop offset=".88" stop-color="#296498"/>
-      <stop offset=".945" stop-color="#71acd4"/>
-      <stop offset="1" stop-color="#296498"/>
+      <stop offset="0" stop-color="#296498" />
+      <stop offset=".055" stop-color="#71acd4" />
+      <stop offset=".12" stop-color="#296498" />
+      <stop offset=".88" stop-color="#296498" />
+      <stop offset=".945" stop-color="#71acd4" />
+      <stop offset="1" stop-color="#296498" />
     </linearGradient>
     <linearGradient id="rim" x2="0" y2="1">
-      <stop offset="0" stop-color="#f8feff"/>
-      <stop offset="1" stop-color="#c3e6ff"/>
+      <stop offset="0" stop-color="#f8feff" />
+      <stop offset="1" stop-color="#c3e6ff" />
     </linearGradient>
     <linearGradient id="paper" x2="0" y2="1">
-      <stop offset="0" stop-color="#e0f4ff"/>
-      <stop offset="1" stop-color="#a6d8fb"/>
+      <stop offset="0" stop-color="#e0f4ff" />
+      <stop offset="1" stop-color="#a6d8fb" />
     </linearGradient>
     <linearGradient id="fold" x2="0" y2="1">
-      <stop offset="0" stop-color="#b1ddff"/>
-      <stop offset="1" stop-color="#7eb9ec"/>
+      <stop offset="0" stop-color="#b1ddff" />
+      <stop offset="1" stop-color="#7eb9ec" />
     </linearGradient>
-    <path id="head" d="M36.62 87.91L36.62 67.56Q36.62 66.75 36.1 66.01L33.51 62.23Q32.4 60.6 33.51 58.9Q35.36 56.09 37.73 53.8Q39.06 52.46 40.84 53.35L44.09 55.09Q45.09 55.61 45.94 54.87Q47.57 53.43 49.35 52.39Q50.38 51.8 50.27 50.58L49.94 46.99Q49.79 45.14 51.64 44.4Q54.38 43.21 56.75 42.62Q58.6 42.18 59.49 44.03L60.85 47.32Q61.3 48.28 62.41 48.17Q64 48.02 65.59 48.17Q66.7 48.28 67.15 47.32L68.51 44.03Q69.4 42.18 71.25 42.62Q73.62 43.21 76.36 44.4Q78.21 45.14 78.06 46.99L77.73 50.58Q77.62 51.8 78.65 52.39Q80.43 53.43 82.06 54.87Q82.91 55.61 83.91 55.09L87.16 53.35Q88.94 52.46 90.27 53.8Q92.64 56.09 94.49 58.9Q95.6 60.6 94.49 62.23L91.9 66.01Q91.38 66.75 91.38 67.56L91.38 87.91C91.38 105.67 36.62 105.67 36.62 87.91Z"/>
-    <clipPath id="face"><use xlink:href="#head"/></clipPath>
-    <path id="sheet" d="M32 8H74Q78 8 81 11L103 33Q106 36 106 40V104Q106 114 96 114H32Q22 114 22 104V18Q22 8 32 8Z"/>
-    <clipPath id="inside"><use xlink:href="#sheet"/></clipPath>
-  </defs>
+    <path id="head" d="M36.62 87.91L36.62 67.56Q36.62 66.75 36.1 66.01L33.51 62.23Q32.4 60.6 33.51 58.9Q35.36 56.09 37.73 53.8Q39.06 52.46 40.84 53.35L44.09 55.09Q45.09 55.61 45.94 54.87Q47.57 53.43 49.35 52.39Q50.38 51.8 50.27 50.58L49.94 46.99Q49.79 45.14 51.64 44.4Q54.38 43.21 56.75 42.62Q58.6 42.18 59.49 44.03L60.85 47.32Q61.3 48.28 62.41 48.17Q64 48.02 65.59 48.17Q66.7 48.28 67.15 47.32L68.51 44.03Q69.4 42.18 71.25 42.62Q73.62 43.21 76.36 44.4Q78.21 45.14 78.06 46.99L77.73 50.58Q77.62 51.8 78.65 52.39Q80.43 53.43 82.06 54.87Q82.91 55.61 83.91 55.09L87.16 53.35Q88.94 52.46 90.27 53.8Q92.64 56.09 94.49 58.9Q95.6 60.6 94.49 62.23L91.9 66.01Q91.38 66.75 91.38 67.56L91.38 87.91C91.38 105.67 36.62 105.67 36.62 87.91Z" />
+    <path id="sheet" d="M32 8H74Q78 8 81 11L103 33Q106 36 106 40V104Q106 114 96 114H32Q22 114 22 104V18Q22 8 32 8Z" />
+    <linearGradient x2="0" y2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(31 0 0 31 76 7)" id="fold-cb1"><stop offset="0" stop-color="#b1ddff" />
+      <stop offset="1" stop-color="#7eb9ec" />
+    </linearGradient></defs>
 
-  <path fill="url(#wall)" d="M22 103H106V110Q106 120 96 120H32Q22 120 22 110Z"/>
-  <use xlink:href="#sheet" fill="url(#rim)"/>
-  <path fill="url(#paper)" d="M32 10H76L104 38V104Q104 112 96 112H32Q24 112 24 104V18Q24 10 32 10Z"/>
-  <g clip-path="url(#inside)">
-    <path fill="#5082b5" d="M76 8L106 38V40H86Q76 40 76 30Z"/>
-    <path fill="url(#fold)" d="M76 7H107V38H86Q76 38 76 28Z"/>
-    <use xlink:href="#sheet" fill="none" stroke="#83b9e4" stroke-width="1.5"/>
-  </g>
+  <path fill="url(#wall)" d="M22 103H106V110Q106 120 96 120H32Q22 120 22 110Z" />
+  <use xlink:href="#sheet" fill="url(#rim)" />
+  <path fill="url(#paper)" d="M32 10H76L104 38V104Q104 112 96 112H32Q24 112 24 104V18Q24 10 32 10Z" />
+  <g>
+    <g><path d="M105.743 37.743Q106 38.828 106 40L86 40Q76 40 76 30L76 8.2Q76.129 8.227 76.257 8.257L105.743 37.743Z" fill="#5082b5" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M105.8 38L86 38Q76 38 76 28L76 8.2Q78.775 8.775 81 11L103 33Q105.225 35.225 105.8 38Z" fill="url(#fold-cb1)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g fill="none" stroke="#83b9e4" stroke-width="1.5"><g><path d="M32 8L74 8Q78 8 81 11L103 33Q106 36 106 40L106 104Q106 114 96 114L32 114Q22 114 22 104L22 18Q22 8 32 8ZM32 8.75Q22.75 8.75 22.75 18L22.75 104Q22.75 113.25 32 113.25L96 113.25Q105.25 113.25 105.25 104L105.25 40Q105.25 36.311 102.47 33.53L80.47 11.53Q77.689 8.75 74 8.75Z" fill="#83b9e4" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g></g>
 
-  <use xlink:href="#head" fill="#347fb6"/>
+  <use xlink:href="#head" fill="#347fb6" />
   <g fill="#fff">
-    <circle cx="49.75" cy="72.4" r="7"/>
-    <circle cx="78.25" cy="72.4" r="7"/>
-    <rect x="61.7" y="69.5" width="4.6" height="9.5" rx="2.3"/>
+    <circle cx="49.75" cy="72.4" r="7" />
+    <circle cx="78.25" cy="72.4" r="7" />
+    <rect x="61.7" y="69.5" width="4.6" height="9.5" rx="2.3" />
   </g>
   <g fill="#283c53">
-    <circle cx="50.25" cy="72.7" r="4.3"/>
-    <circle cx="77.75" cy="72.7" r="4.3"/>
+    <circle cx="50.25" cy="72.7" r="4.3" />
+    <circle cx="77.75" cy="72.7" r="4.3" />
   </g>
-  <path clip-path="url(#face)" fill="none" stroke="#fff" stroke-width="3.1" stroke-linejoin="round" d="M35.88 83.47L45.69 84.43Q46.98 84.58 47.09 85.84L47.35 89.02Q47.42 89.83 48.24 89.91L56.97 90.54Q57.9 90.61 58.01 89.69L58.45 86.62Q58.63 85.32 59.93 85.32L68.07 85.32Q69.37 85.32 69.55 86.62L69.99 89.69Q70.1 90.61 71.03 90.54L79.76 89.91Q80.58 89.83 80.65 89.02L80.91 85.84Q81.02 84.58 82.31 84.43L92.12 83.47"/>
-</svg>
+  <g><path d="M91.38 81.985L91.38 85.1L82.489 85.97Q82.457 85.973 82.455 85.967L82.455 85.966L82.194 89.153Q82.013 91.248 79.911 91.453Q79.891 91.455 79.872 91.456L71.146 92.086Q68.747 92.266 68.453 89.894L68.02 86.87L59.98 86.87L59.547 89.894Q59.253 92.266 56.858 92.086L48.128 91.456Q48.109 91.455 48.089 91.453Q45.987 91.248 45.805 89.146L45.546 85.975Q45.546 85.974 45.539 85.973L36.62 85.1L36.62 81.985L45.841 82.887Q48.414 83.186 48.634 85.705L48.855 88.4L56.549 88.956L56.916 86.4Q57.28 83.77 59.93 83.77L68.07 83.77Q70.72 83.77 71.085 86.407L71.451 88.956L79.146 88.4L79.365 85.714Q79.586 83.186 82.131 82.89L91.38 81.985Z" fill="#fff" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></svg>

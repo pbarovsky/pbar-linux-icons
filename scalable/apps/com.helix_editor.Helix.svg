@@ -1,68 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="violet">
-      <stop stop-color="#7c73d6"/>
-      <stop offset=".56" stop-color="#675cbf"/>
-      <stop offset=".86" stop-color="#655aba"/>
-      <stop offset="1" stop-color="#4d4295"/>
+      <stop stop-color="#7c73d6" />
+      <stop offset=".56" stop-color="#675cbf" />
+      <stop offset=".86" stop-color="#655aba" />
+      <stop offset="1" stop-color="#4d4295" />
     </linearGradient>
     <linearGradient id="blue">
-      <stop stop-color="#268cae"/>
-      <stop offset=".16" stop-color="#45b9db"/>
-      <stop offset=".43" stop-color="#3ab1d5"/>
-      <stop offset="1" stop-color="#56c7e5"/>
+      <stop stop-color="#268cae" />
+      <stop offset=".16" stop-color="#45b9db" />
+      <stop offset=".43" stop-color="#3ab1d5" />
+      <stop offset="1" stop-color="#56c7e5" />
     </linearGradient>
     <linearGradient id="aqua">
-      <stop stop-color="#56c6d7"/>
-      <stop offset=".13" stop-color="#7bdeea"/>
-      <stop offset=".84" stop-color="#7dddea"/>
-      <stop offset="1" stop-color="#5cc8d9"/>
+      <stop stop-color="#56c6d7" />
+      <stop offset=".13" stop-color="#7bdeea" />
+      <stop offset=".84" stop-color="#7dddea" />
+      <stop offset="1" stop-color="#5cc8d9" />
     </linearGradient>
     <linearGradient id="lilac">
-      <stop stop-color="#8d6ac4"/>
-      <stop offset=".14" stop-color="#a986dc"/>
-      <stop offset=".83" stop-color="#a582da"/>
-      <stop offset="1" stop-color="#8e6cc2"/>
+      <stop stop-color="#8d6ac4" />
+      <stop offset=".14" stop-color="#a986dc" />
+      <stop offset=".83" stop-color="#a582da" />
+      <stop offset="1" stop-color="#8e6cc2" />
     </linearGradient>
-    <path id="top" d="M27.7 5.5 97.29 45.68a6 6 0 0 1 3.01 5.21v13.36q0 1.62-.81 3.01L30.7 27.53a6 6 0 0 1-3-5.2Z"/>
-    <path id="bottom" d="M100.3 119.54 30.71 79.36a6 6 0 0 1-3.01-5.21V60.79q0-1.62.81-3.01L97.3 97.51a6 6 0 0 1 3 5.2Z"/>
-    <path id="fold" d="M93.65 11.57 97.3 13.68a6 6 0 0 1 3 5.2v13.36a6 6 0 0 1-3 5.2L34.4 73.76c-2.25 1.3-3.05 4.12-2.27 6.42L30.7 79.35a6 6 0 0 1-3-5.2V60.78a6 6 0 0 1 3-5.2L93.6 19.27c2.96-1.71 3-5.94.05-7.7Z"/>
-    <path id="wall" d="M27.7 70v6.5a6 6 0 0 0 3 5.2l3.65 2.11C31.73 81.85 31.64 77.7 34.4 76.11L97.3 39.79a6 6 0 0 0 3-5.2V30Z"/>
-    <path id="lip" d="M27.7 62.18a6 6 0 0 1 3-5.2L93.6 20.67C98.24 17.995 97.175 13.64 93.65 11.57c2.95 1.76 2.91 5.99-.05 7.7L30.7 55.58a6 6 0 0 0-3 5.2Z"/>
-    <clipPath id="top-face"><use xlink:href="#top"/></clipPath>
-    <clipPath id="bottom-face"><use xlink:href="#bottom"/></clipPath>
-    <clipPath id="back">
-      <use xlink:href="#top"/>
-      <use xlink:href="#top" y="2.35"/>
-      <use xlink:href="#bottom"/>
-      <use xlink:href="#bottom" y="2.35"/>
-    </clipPath>
+    <path id="top" d="M27.7 5.5 97.29 45.68a6 6 0 0 1 3.01 5.21v13.36q0 1.62-.81 3.01L30.7 27.53a6 6 0 0 1-3-5.2Z" />
+    <path id="bottom" d="M100.3 119.54 30.71 79.36a6 6 0 0 1-3.01-5.21V60.79q0-1.62.81-3.01L97.3 97.51a6 6 0 0 1 3 5.2Z" />
+    <path id="fold" d="M93.65 11.57 97.3 13.68a6 6 0 0 1 3 5.2v13.36a6 6 0 0 1-3 5.2L34.4 73.76c-2.25 1.3-3.05 4.12-2.27 6.42L30.7 79.35a6 6 0 0 1-3-5.2V60.78a6 6 0 0 1 3-5.2L93.6 19.27c2.96-1.71 3-5.94.05-7.7Z" />
+    <path id="wall" d="M27.7 70v6.5a6 6 0 0 0 3 5.2l3.65 2.11C31.73 81.85 31.64 77.7 34.4 76.11L97.3 39.79a6 6 0 0 0 3-5.2V30Z" />
+    <path id="lip" d="M27.7 62.18a6 6 0 0 1 3-5.2L93.6 20.67C98.24 17.995 97.175 13.64 93.65 11.57c2.95 1.76 2.91 5.99-.05 7.7L30.7 55.58a6 6 0 0 0-3 5.2Z" />
     <filter id="shadow" x="-.15" y="-.15" width="1.3" height="1.4" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.5"/>
+      <feGaussianBlur stdDeviation="1.5" />
     </filter>
-  </defs>
+  <linearGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(72.6 0 0 61.76 27.7 5.5)" id="violet-cb1"><stop stop-color="#7c73d6" />
+      <stop offset=".56" stop-color="#675cbf" />
+      <stop offset=".86" stop-color="#655aba" />
+      <stop offset="1" stop-color="#4d4295" />
+    </linearGradient><linearGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(72.6 0 0 61.76 27.7 57.78)" id="blue-cb2"><stop stop-color="#268cae" />
+      <stop offset=".16" stop-color="#45b9db" />
+      <stop offset=".43" stop-color="#3ab1d5" />
+      <stop offset="1" stop-color="#56c7e5" />
+    </linearGradient></defs>
 
-  <use xlink:href="#top" y="2.35" fill="#4a3e9a"/>
-  <use xlink:href="#top" fill="#aba1fa"/>
-  <g clip-path="url(#top-face)">
-    <use xlink:href="#top" y="1.375" fill="url(#violet)"/>
-  </g>
-  <use xlink:href="#bottom" y="2.35" fill="#1888ab"/>
-  <use xlink:href="#bottom" fill="#92e7f6"/>
-  <g clip-path="url(#bottom-face)">
-    <use xlink:href="#bottom" y="1.375" fill="url(#blue)"/>
-  </g>
+  <use xlink:href="#top" y="2.35" fill="#4a3e9a" />
+  <use xlink:href="#top" fill="#aba1fa" />
+  <g>
+    <g transform="matrix(1 0 0 1 0 1.375)" fill="url(#violet)"><g><path d="M27.7 5.5L97.29 45.68Q100.295 47.407 100.3 50.868L100.3 62.875Q100.3 64.495 99.49 65.885L30.7 26.155Q27.702 24.424 27.7 20.965L27.7 5.5Z" fill="url(#violet-cb1)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g></g>
+  <use xlink:href="#bottom" y="2.35" fill="#1888ab" />
+  <use xlink:href="#bottom" fill="#92e7f6" />
+  <g>
+    <g transform="matrix(1 0 0 1 0 1.375)" fill="url(#blue)"><g><path d="M100.3 118.165L30.71 77.985Q27.705 76.258 27.7 72.797L27.7 60.79Q27.7 59.17 28.51 57.78L97.3 97.51Q100.298 99.241 100.3 102.7Z" fill="url(#blue-cb2)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g></g>
 
-  <g clip-path="url(#back)" fill="#231449" opacity=".42">
-    <use xlink:href="#fold" y="4.3" filter="url(#shadow)"/>
-    <use xlink:href="#fold" y="36.31" filter="url(#shadow)"/>
-  </g>
-  <use xlink:href="#wall" fill="#359ab1"/>
-  <use xlink:href="#fold" fill="url(#aqua)"/>
-  <use xlink:href="#lip" fill="#b1f2f8"/>
+  <g fill="#231449" opacity=".42">
+    <g transform="matrix(1 0 0 1 0 4.3)" filter="url(#shadow)"><g><path d="M74.265 50.741L56.678 40.584L76.296 29.259L93.883 39.413L74.265 50.741ZM27.7 60.77Q27.702 57.311 30.7 55.58L31.423 55.163L49.013 65.322L34.4 73.76C32.812 74.678 31.946 76.353 31.849 78.067L30.71 77.41Q27.705 75.683 27.7 72.222L27.7 60.77Z" fill="#231449" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g><g transform="matrix(1 0 0 1 0 36.31)" filter="url(#shadow)"><g><path d="M39.522 50.488L59.142 39.162L76.728 49.319L57.113 60.645L39.522 50.488ZM93.65 11.57L97.3 13.68Q100.298 15.411 100.3 18.87L100.3 30.29Q100.3 31.91 99.49 33.3L84.397 24.583L93.6 19.27C96.56 17.56 96.6 13.33 93.65 11.57Z" fill="#231449" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g></g>
+  <use xlink:href="#wall" fill="#359ab1" />
+  <use xlink:href="#fold" fill="url(#aqua)" />
+  <use xlink:href="#lip" fill="#b1f2f8" />
   <g transform="translate(0 32.01)">
-    <use xlink:href="#wall" fill="#6b4ca3"/>
-    <use xlink:href="#fold" fill="url(#lilac)"/>
-    <use xlink:href="#lip" fill="#cbaff4"/>
+    <use xlink:href="#wall" fill="#6b4ca3" />
+    <use xlink:href="#fold" fill="url(#lilac)" />
+    <use xlink:href="#lip" fill="#cbaff4" />
   </g>
 </svg>

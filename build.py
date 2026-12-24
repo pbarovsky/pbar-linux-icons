@@ -7,6 +7,8 @@
   - symbolic / трей / стрелки / точки — Papirus-Dark
     (symbolic перекрашены в светлый цвет под тёмную тему)
   - всё остальное — Papirus-Dark -> breeze-dark -> hicolor
+  - clip-path во всех SVG запекается в геометрию (clipbake.py): QtSvg в KDE
+    его не поддерживает
 
 Особенность KDE: KIconLoader ищет имя (и его «обрезки»: audio-volume-high ->
 audio-volume -> audio, а также audio-x-generic) целиком внутри одной темы,
@@ -21,7 +23,12 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 from pathlib import Path
+
+sys.dont_write_bytecode = True  # без __pycache__ в каталоге темы
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import clipbake  # noqa: E402  (нужен python3-skia-pathops)
 
 HOME = Path.home()
 NEUWAITA = HOME / ".local/share/icons/Neuwaita"
@@ -322,6 +329,24 @@ for label, theme in FALLBACKS:
         ours.add(n)
         fb_count += 1
 
+# ------------------------------------------------ 5a. clip-path -> геометрия
+# QtSvg в KDE не поддерживает <clipPath> и рисует обрезаемые фигуры целиком
+# (у иконок файлов Neuwaita закрашивается загнутый угол). Запекаем обрезку.
+baked, skipped = 0, []
+for f in sorted(OUT.rglob("*.svg")):
+    if f.is_symlink() or ".git" in f.parts:
+        continue
+    text = f.read_text(encoding="utf-8")
+    if "clip-path" not in text and "clipPath" not in text:
+        continue
+    try:
+        f.write_text(clipbake.bake(text), encoding="utf-8")
+        baked += 1
+    except clipbake.Unsupported as e:
+        skipped.append(f"{f.relative_to(OUT)}: {e}")
+if skipped:
+    print("clip-path не запечён (файл оставлен как есть):", *skipped, sep="\n  ")
+
 # -------------------------------------------------------- 6. index.theme
 dirs = sorted(sections)
 lines = [
@@ -357,4 +382,4 @@ for d in dirs:
 (OUT / "index.theme").write_text("\n".join(lines), encoding="utf-8")
 
 subprocess.run(["gtk-update-icon-cache", "-f", "-q", str(OUT)], check=False)
-print(f"Готово: {OUT}  (имён: {len(ours)}, явных фолбэков: {fb_count})")
+print(f"Готово: {OUT}  (имён: {len(ours)}, явных фолбэков: {fb_count}, запечено clip-path: {baked})")

@@ -1,40 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="wall">
-      <stop offset="0" stop-color="#9096a1"/>
-      <stop offset=".055" stop-color="#c0c4ce"/>
-      <stop offset=".12" stop-color="#9096a1"/>
-      <stop offset=".88" stop-color="#9096a1"/>
-      <stop offset=".945" stop-color="#c0c4ce"/>
-      <stop offset="1" stop-color="#9096a1"/>
+      <stop offset="0" stop-color="#9096a1" />
+      <stop offset=".055" stop-color="#c0c4ce" />
+      <stop offset=".12" stop-color="#9096a1" />
+      <stop offset=".88" stop-color="#9096a1" />
+      <stop offset=".945" stop-color="#c0c4ce" />
+      <stop offset="1" stop-color="#9096a1" />
     </linearGradient>
     <linearGradient id="rim" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#f5f6fc"/>
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#f5f6fc" />
     </linearGradient>
     <linearGradient id="paper" x2="0" y2="1">
-      <stop offset="0" stop-color="#f0f2f7"/>
-      <stop offset="1" stop-color="#dadfe8"/>
+      <stop offset="0" stop-color="#f0f2f7" />
+      <stop offset="1" stop-color="#dadfe8" />
     </linearGradient>
     <linearGradient id="fold" x2="0" y2="1">
-      <stop offset="0" stop-color="#d8dce6"/>
-      <stop offset="1" stop-color="#c0c7d4"/>
+      <stop offset="0" stop-color="#d8dce6" />
+      <stop offset="1" stop-color="#c0c7d4" />
     </linearGradient>
-    <path id="sheet" d="M32 8H74Q78 8 81 11L103 33Q106 36 106 40V104Q106 114 96 114H32Q22 114 22 104V18Q22 8 32 8Z"/>
-    <clipPath id="inside"><use xlink:href="#sheet"/></clipPath>
-  </defs>
+    <path id="sheet" d="M32 8H74Q78 8 81 11L103 33Q106 36 106 40V104Q106 114 96 114H32Q22 114 22 104V18Q22 8 32 8Z" />
+    <linearGradient x2="0" y2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(31 0 0 31 76 7)" id="fold-cb1"><stop offset="0" stop-color="#d8dce6" />
+      <stop offset="1" stop-color="#c0c7d4" />
+    </linearGradient></defs>
 
-  <path fill="url(#wall)" d="M22 103H106V110Q106 120 96 120H32Q22 120 22 110Z"/>
-  <use xlink:href="#sheet" fill="url(#rim)"/>
-  <path fill="url(#paper)" d="M32 10H76L104 38V104Q104 112 96 112H32Q24 112 24 104V18Q24 10 32 10Z"/>
-  <g clip-path="url(#inside)">
-    <path fill="#949baa" d="M76 8L106 38V40H86Q76 40 76 30Z"/>
-    <path fill="url(#fold)" d="M76 7H107V38H86Q76 38 76 28Z"/>
-    <use xlink:href="#sheet" fill="none" stroke="#bec4cf" stroke-width="1.5"/>
-  </g>
+  <path fill="url(#wall)" d="M22 103H106V110Q106 120 96 120H32Q22 120 22 110Z" />
+  <use xlink:href="#sheet" fill="url(#rim)" />
+  <path fill="url(#paper)" d="M32 10H76L104 38V104Q104 112 96 112H32Q24 112 24 104V18Q24 10 32 10Z" />
+  <g>
+    <g><path d="M105.743 37.743Q106 38.828 106 40L86 40Q76 40 76 30L76 8.2Q76.129 8.227 76.257 8.257L105.743 37.743Z" fill="#949baa" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M105.8 38L86 38Q76 38 76 28L76 8.2Q78.775 8.775 81 11L103 33Q105.225 35.225 105.8 38Z" fill="url(#fold-cb1)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g fill="none" stroke="#bec4cf" stroke-width="1.5"><g><path d="M32 8L74 8Q78 8 81 11L103 33Q106 36 106 40L106 104Q106 114 96 114L32 114Q22 114 22 104L22 18Q22 8 32 8ZM32 8.75Q22.75 8.75 22.75 18L22.75 104Q22.75 113.25 32 113.25L96 113.25Q105.25 113.25 105.25 104L105.25 40Q105.25 36.311 102.47 33.53L80.47 11.53Q77.689 8.75 74 8.75Z" fill="#bec4cf" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g></g>
 
-  <path id="swash" d="M39 64C45 56 53.5 58 50.5 65.5C48.8 70 39 78.5 39 85C39 90 44.2 92.2 49 87.1L55 80.5
-           M80.5 83C68 82 58.3 87.7 58.3 93.3C58.3 99.4 68.7 99.7 70.9 89Q72 83.8 72 82" fill="none" stroke="#a2aec1" stroke-linecap="round" stroke-width="6"/>
-  <path id="handle" fill="#707d92" d="M70.5 60.5 86 45Q88 43 90 45L93.5 48.5Q95.5 50.5 93.5 52.5L78 68Z"/>
-  <path id="brush" fill="#647187" d="M53.3 72C57.3 71.5 58.1 69.4 58.6 67A7.2 7.2 0 0 1 72.8 68.5C72.8 78 60 81 53.3 72Z"/>
+  <path id="swash" d="M39 64C45 56 53.5 58 50.5 65.5C48.8 70 39 78.5 39 85C39 90 44.2 92.2 49 87.1L55 80.5            M80.5 83C68 82 58.3 87.7 58.3 93.3C58.3 99.4 68.7 99.7 70.9 89Q72 83.8 72 82" fill="none" stroke="#a2aec1" stroke-linecap="round" stroke-width="6" />
+  <path id="handle" fill="#707d92" d="M70.5 60.5 86 45Q88 43 90 45L93.5 48.5Q95.5 50.5 93.5 52.5L78 68Z" />
+  <path id="brush" fill="#647187" d="M53.3 72C57.3 71.5 58.1 69.4 58.6 67A7.2 7.2 0 0 1 72.8 68.5C72.8 78 60 81 53.3 72Z" />
 </svg>

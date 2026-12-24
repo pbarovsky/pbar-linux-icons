@@ -1,59 +1,48 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="wall">
-      <stop stop-color="#87339f"/>
-      <stop offset=".3" stop-color="#87339f"/>
-      <stop offset=".5" stop-color="#a846b9"/>
-      <stop offset=".7" stop-color="#87339f"/>
-      <stop offset="1" stop-color="#87339f"/>
+      <stop stop-color="#87339f" />
+      <stop offset=".3" stop-color="#87339f" />
+      <stop offset=".5" stop-color="#a846b9" />
+      <stop offset=".7" stop-color="#87339f" />
+      <stop offset="1" stop-color="#87339f" />
     </linearGradient>
     <linearGradient id="rim" x2="0" y2="1">
-      <stop stop-color="#f4e1f6"/>
-      <stop offset="1" stop-color="#d585dc"/>
+      <stop stop-color="#f4e1f6" />
+      <stop offset="1" stop-color="#d585dc" />
     </linearGradient>
     <linearGradient id="orange">
-      <stop stop-color="#d65312"/>
-      <stop offset=".28" stop-color="#ef6108"/>
-      <stop offset=".5" stop-color="#ff871b"/>
-      <stop offset=".72" stop-color="#ef6108"/>
-      <stop offset="1" stop-color="#d65312"/>
+      <stop stop-color="#d65312" />
+      <stop offset=".28" stop-color="#ef6108" />
+      <stop offset=".5" stop-color="#ff871b" />
+      <stop offset=".72" stop-color="#ef6108" />
+      <stop offset="1" stop-color="#d65312" />
     </linearGradient>
     <linearGradient id="gold">
-      <stop stop-color="#dc8c04"/>
-      <stop offset=".25" stop-color="#f3ad08"/>
-      <stop offset=".5" stop-color="#ffcf2c"/>
-      <stop offset=".75" stop-color="#f3ad08"/>
-      <stop offset="1" stop-color="#dc8c04"/>
+      <stop stop-color="#dc8c04" />
+      <stop offset=".25" stop-color="#f3ad08" />
+      <stop offset=".5" stop-color="#ffcf2c" />
+      <stop offset=".75" stop-color="#f3ad08" />
+      <stop offset="1" stop-color="#dc8c04" />
     </linearGradient>
     <linearGradient id="face" x2="0" y2="1">
-      <stop stop-color="#ca6ed4"/>
-      <stop offset="1" stop-color="#b551c2"/>
+      <stop stop-color="#ca6ed4" />
+      <stop offset="1" stop-color="#b551c2" />
     </linearGradient>
-    <path id="history" d="M40.489 29.989A33.25 33.25 0 1 1 31.883 62.106
-      A3.25 3.25 0 0 1 38.161 60.423A26.75 26.75 0 1 0 45.085 34.585
-      L49.237 38.737A1.8 1.8 0 0 1 47.964 41.81
-      H36.65A3.4 3.4 0 0 1 33.25 38.41
-      V27.09A1.8 1.8 0 0 1 36.323 25.817Z
-      M60.75 37.5a3.25 3.25 0 0 1 6.5 0V53.66
-      L77.672 59.913a3.25 3.25 0 0 1 -3.344 5.574
-      L62.328 58.287Q60.75 57.288 60.75 55.5Z"/>
-    <clipPath id="front"><use xlink:href="#history"/></clipPath>
-    <clipPath id="raised"><use xlink:href="#history" y="-1.2"/></clipPath>
+    <path id="history" d="M40.489 29.989A33.25 33.25 0 1 1 31.883 62.106       A3.25 3.25 0 0 1 38.161 60.423A26.75 26.75 0 1 0 45.085 34.585       L49.237 38.737A1.8 1.8 0 0 1 47.964 41.81       H36.65A3.4 3.4 0 0 1 33.25 38.41       V27.09A1.8 1.8 0 0 1 36.323 25.817Z       M60.75 37.5a3.25 3.25 0 0 1 6.5 0V53.66       L77.672 59.913a3.25 3.25 0 0 1 -3.344 5.574       L62.328 58.287Q60.75 57.288 60.75 55.5Z" />
     <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.6"/>
+      <feGaussianBlur stdDeviation="1.6" />
     </filter>
   </defs>
-  <path d="M14 67a50 50 0 0 1 100 0v6a50 50 0 0 1 -100 0Z" fill="url(#orange)"/>
-  <path d="M14 61a50 50 0 0 1 100 0v6a50 50 0 0 1 -100 0Z" fill="url(#gold)"/>
-  <path d="M14 55a50 50 0 0 1 100 0v6a50 50 0 0 1 -100 0Z" fill="url(#wall)"/>
-  <circle cx="64" cy="55" r="50" fill="url(#rim)"/>
-  <circle cx="64" cy="55" r="47.75" fill="url(#face)"/>
-  <use xlink:href="#history" y="3" fill="#4f105e" opacity=".36" filter="url(#shadow)"/>
-  <use xlink:href="#history" fill="#e2a8e8"/>
-  <g clip-path="url(#front)">
-    <g clip-path="url(#raised)">
-      <use xlink:href="#history" fill="#ffffff"/>
-      <use xlink:href="#history" y="1.2" fill="#fce6fc"/>
-    </g>
+  <path d="M14 67a50 50 0 0 1 100 0v6a50 50 0 0 1 -100 0Z" fill="url(#orange)" />
+  <path d="M14 61a50 50 0 0 1 100 0v6a50 50 0 0 1 -100 0Z" fill="url(#gold)" />
+  <path d="M14 55a50 50 0 0 1 100 0v6a50 50 0 0 1 -100 0Z" fill="url(#wall)" />
+  <circle cx="64" cy="55" r="50" fill="url(#rim)" />
+  <circle cx="64" cy="55" r="47.75" fill="url(#face)" />
+  <use xlink:href="#history" y="3" fill="#4f105e" opacity=".36" filter="url(#shadow)" />
+  <use xlink:href="#history" fill="#e2a8e8" />
+  <g>
+    <g>
+      <g fill="#ffffff"><g><path d="M40.489 29.989Q45.701 24.777 52.628 22.256Q59.555 19.735 66.898 20.377Q74.242 21.02 80.625 24.705Q87.009 28.391 91.237 34.429Q95.465 40.468 96.745 47.727Q97.185 50.222 97.248 52.701Q97.251 52.817 97.253 52.934Q97.179 56.942 96.117 60.906Q94.209 68.027 89.471 73.673Q84.733 79.32 78.052 82.435Q71.371 85.551 64 85.551Q56.628 85.55 49.948 82.435Q43.267 79.32 38.529 73.673Q33.791 68.026 31.883 60.906Q31.809 60.62 31.769 60.353Q32.071 58.725 34.189 58.157Q37.297 57.324 38.161 60.423Q39.696 66.151 43.508 70.694Q47.319 75.237 52.694 77.744Q58.069 80.25 63.999 80.25Q69.929 80.251 75.304 77.745Q80.679 75.238 84.491 70.696Q88.303 66.153 89.838 60.425Q90.797 56.844 90.755 53.22Q90.753 53.074 90.75 52.927Q90.81 50.303 90.343 47.656Q89.314 41.816 85.912 36.958Q82.511 32.1 77.375 29.135Q72.24 26.169 66.332 25.652Q60.424 25.135 54.851 27.163Q49.278 29.192 45.085 33.385L45.694 33.994Q45.386 34.284 45.085 34.585L49.237 38.737Q49.529 39.029 49.667 39.353Q49.671 39.363 49.676 39.373Q49.654 39.436 49.627 39.499Q49.167 40.61 47.964 40.61L36.65 40.61Q33.25 40.61 33.25 37.21L33.25 27.089Q33.25 25.887 34.361 25.427Q35.473 24.966 36.323 25.817ZM60.75 37.5Q60.75 34.25 64 34.25Q67.25 34.25 67.25 37.5L67.25 53.66L77.672 59.913Q78.891 60.644 79.257 61.589Q79.308 61.721 79.342 61.857Q79.202 62.48 78.787 63.172Q77.951 64.565 76.836 64.844Q75.722 65.123 74.328 64.287L62.328 57.087Q60.75 56.088 60.75 54.3Z" fill="#ffffff" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g><g transform="matrix(1 0 0 1 0 1.2)" fill="#fce6fc"><g><path d="M40.489 29.989Q45.701 24.777 52.628 22.256Q59.555 19.735 66.898 20.377Q74.242 21.02 80.625 24.705Q87.009 28.391 91.237 34.429Q95.465 40.468 96.745 47.727Q97.152 50.037 97.237 52.333Q97.1 56.038 96.117 59.706Q94.209 66.827 89.471 72.473Q84.733 78.12 78.052 81.235Q71.371 84.351 64 84.351Q56.628 84.35 49.948 81.235Q43.267 78.12 38.529 72.473Q33.836 66.88 31.919 59.841Q32.423 58.63 34.189 58.157Q37.297 57.324 38.161 60.423Q39.696 66.151 43.508 70.694Q47.319 75.237 52.694 77.744Q58.069 80.25 63.999 80.25Q69.929 80.251 75.304 77.745Q80.679 75.238 84.491 70.696Q88.303 66.153 89.838 60.425Q90.836 56.7 90.75 52.927Q90.764 52.328 90.75 51.727Q90.81 49.103 90.343 46.456Q89.314 40.616 85.912 35.758Q82.511 30.9 77.375 27.935Q72.24 24.969 66.332 24.452Q60.424 23.935 54.851 25.963Q49.278 27.992 45.085 32.185L45.694 32.794Q45.386 33.084 45.085 33.385L45.694 33.994Q45.386 34.284 45.085 34.585L49.237 38.737Q49.28 38.78 49.32 38.824Q48.838 39.41 47.964 39.41L36.65 39.41Q33.25 39.41 33.25 36.01L33.25 27.089Q33.25 25.887 34.361 25.427Q35.473 24.966 36.323 25.817ZM60.75 37.5Q60.75 34.25 64 34.25Q67.25 34.25 67.25 37.5L67.25 53.66L77.672 59.913Q78.708 60.535 79.128 61.31Q78.99 61.633 78.787 61.972Q77.951 63.365 76.836 63.644Q75.722 63.923 74.328 63.087L62.328 55.887Q60.75 54.888 60.75 53.1L60.75 37.5Z" fill="#fce6fc" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g></g>
   </g>
 </svg>

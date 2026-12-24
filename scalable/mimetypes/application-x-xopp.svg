@@ -1,46 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="wall">
-      <stop offset="0" stop-color="#9096a1"/>
-      <stop offset=".055" stop-color="#c0c4ce"/>
-      <stop offset=".12" stop-color="#9096a1"/>
-      <stop offset=".88" stop-color="#9096a1"/>
-      <stop offset=".945" stop-color="#c0c4ce"/>
-      <stop offset="1" stop-color="#9096a1"/>
+      <stop offset="0" stop-color="#9096a1" />
+      <stop offset=".055" stop-color="#c0c4ce" />
+      <stop offset=".12" stop-color="#9096a1" />
+      <stop offset=".88" stop-color="#9096a1" />
+      <stop offset=".945" stop-color="#c0c4ce" />
+      <stop offset="1" stop-color="#9096a1" />
     </linearGradient>
     <linearGradient id="rim" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#f5f6fc"/>
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#f5f6fc" />
     </linearGradient>
     <linearGradient id="paper" x2="0" y2="1">
-      <stop offset="0" stop-color="#f0f2f7"/>
-      <stop offset="1" stop-color="#dadfe8"/>
+      <stop offset="0" stop-color="#f0f2f7" />
+      <stop offset="1" stop-color="#dadfe8" />
     </linearGradient>
     <linearGradient id="fold" x2="0" y2="1">
-      <stop offset="0" stop-color="#d8dce6"/>
-      <stop offset="1" stop-color="#c0c7d4"/>
+      <stop offset="0" stop-color="#d8dce6" />
+      <stop offset="1" stop-color="#c0c7d4" />
     </linearGradient>
-    <path id="sheet" d="M32 8H74Q78 8 81 11L103 33Q106 36 106 40V104Q106 114 96 114H32Q22 114 22 104V18Q22 8 32 8Z"/>
-    <clipPath id="inside"><use xlink:href="#sheet"/></clipPath>
-  </defs>
+    <path id="sheet" d="M32 8H74Q78 8 81 11L103 33Q106 36 106 40V104Q106 114 96 114H32Q22 114 22 104V18Q22 8 32 8Z" />
+    <linearGradient x2="0" y2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(31 0 0 31 76 7)" id="fold-cb1"><stop offset="0" stop-color="#d8dce6" />
+      <stop offset="1" stop-color="#c0c7d4" />
+    </linearGradient></defs>
 
-  <path fill="url(#wall)" d="M22 103H106V110Q106 120 96 120H32Q22 120 22 110Z"/>
-  <use xlink:href="#sheet" fill="url(#rim)"/>
-  <path fill="url(#paper)" d="M32 10H76L104 38V104Q104 112 96 112H32Q24 112 24 104V18Q24 10 32 10Z"/>
-  <g clip-path="url(#inside)">
-    <path fill="#949baa" d="M76 8L106 38V40H86Q76 40 76 30Z"/>
-    <path fill="url(#fold)" d="M76 7H107V38H86Q76 38 76 28Z"/>
-    <use xlink:href="#sheet" fill="none" stroke="#bec4cf" stroke-width="1.5"/>
-  </g>
+  <path fill="url(#wall)" d="M22 103H106V110Q106 120 96 120H32Q22 120 22 110Z" />
+  <use xlink:href="#sheet" fill="url(#rim)" />
+  <path fill="url(#paper)" d="M32 10H76L104 38V104Q104 112 96 112H32Q24 112 24 104V18Q24 10 32 10Z" />
+  <g>
+    <g><path d="M105.743 37.743Q106 38.828 106 40L86 40Q76 40 76 30L76 8.2Q76.129 8.227 76.257 8.257L105.743 37.743Z" fill="#949baa" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M105.8 38L86 38Q76 38 76 28L76 8.2Q78.775 8.775 81 11L103 33Q105.225 35.225 105.8 38Z" fill="url(#fold-cb1)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g fill="none" stroke="#bec4cf" stroke-width="1.5"><g><path d="M32 8L74 8Q78 8 81 11L103 33Q106 36 106 40L106 104Q106 114 96 114L32 114Q22 114 22 104L22 18Q22 8 32 8ZM32 8.75Q22.75 8.75 22.75 18L22.75 104Q22.75 113.25 32 113.25L96 113.25Q105.25 113.25 105.25 104L105.25 40Q105.25 36.311 102.47 33.53L80.47 11.53Q77.689 8.75 74 8.75Z" fill="#bec4cf" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g></g>
 
-  <path id="ink" fill="#39364b"
-        d="M33.8 69.8Q39 62.1 44.2 62.1C48.9 62.1 50 66.4 51.2 70.4L52.4 74.3
-           L56.6 67.5Q60 62.1 63.8 62.1C69.7 62.1 70.1 69.4 65.5 69.4
-           C63.6 69.4 63.1 67.5 61.4 67.5Q60 67.5 57.8 70.6L53.4 77.7
-           L56.3 87.4Q57.9 92.9 61.6 87.4L62.9 88.8Q59.4 96.1 55.7 96.1
-           C52.5 96.1 51.4 93.9 50.1 89.7L48.4 84 43.8 91.2Q40.4 96.3 36.8 96.3
-           C31 96.3 30.6 89 35 89C37 89 37.5 90.9 39.1 90.9Q40.8 90.9 42.5 88.4
-           L47.4 80.6 44.6 71.3Q42.6 63.8 35.3 71.3Z"/>
-  <path id="pencil" fill="#dc6a1f" d="M65 76.5 88 53.5Q90.5 51 93 53.5L96.5 57Q99 59.5 96.5 62L73.5 85Z"/>
-  <path id="point" fill="#39364b" d="M63.4 79 71 86.6 62 89Q60.6 89.4 61 88Z"/>
+  <path id="ink" fill="#39364b" d="M33.8 69.8Q39 62.1 44.2 62.1C48.9 62.1 50 66.4 51.2 70.4L52.4 74.3            L56.6 67.5Q60 62.1 63.8 62.1C69.7 62.1 70.1 69.4 65.5 69.4            C63.6 69.4 63.1 67.5 61.4 67.5Q60 67.5 57.8 70.6L53.4 77.7            L56.3 87.4Q57.9 92.9 61.6 87.4L62.9 88.8Q59.4 96.1 55.7 96.1            C52.5 96.1 51.4 93.9 50.1 89.7L48.4 84 43.8 91.2Q40.4 96.3 36.8 96.3            C31 96.3 30.6 89 35 89C37 89 37.5 90.9 39.1 90.9Q40.8 90.9 42.5 88.4            L47.4 80.6 44.6 71.3Q42.6 63.8 35.3 71.3Z" />
+  <path id="pencil" fill="#dc6a1f" d="M65 76.5 88 53.5Q90.5 51 93 53.5L96.5 57Q99 59.5 96.5 62L73.5 85Z" />
+  <path id="point" fill="#39364b" d="M63.4 79 71 86.6 62 89Q60.6 89.4 61 88Z" />
 </svg>

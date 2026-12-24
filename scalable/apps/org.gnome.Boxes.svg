@@ -1,82 +1,72 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="bars" x1="0" y1="14" x2="0" y2="109" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#bfcbdd"/>
-      <stop offset="1" stop-color="#b3c0d2"/>
+      <stop stop-color="#bfcbdd" />
+      <stop offset="1" stop-color="#b3c0d2" />
     </linearGradient>
     <linearGradient id="upright">
-      <stop stop-color="#e7edf8"/>
-      <stop offset=".16" stop-color="#c3cfe1"/>
-      <stop offset="1" stop-color="#8f9cb4"/>
+      <stop stop-color="#e7edf8" />
+      <stop offset=".16" stop-color="#c3cfe1" />
+      <stop offset="1" stop-color="#8f9cb4" />
     </linearGradient>
     <linearGradient id="side">
-      <stop stop-color="#778296"/>
-      <stop offset=".28" stop-color="#99a6bb"/>
-      <stop offset=".5" stop-color="#8391a7"/>
-      <stop offset=".72" stop-color="#99a6bb"/>
-      <stop offset="1" stop-color="#778296"/>
+      <stop stop-color="#778296" />
+      <stop offset=".28" stop-color="#99a6bb" />
+      <stop offset=".5" stop-color="#8391a7" />
+      <stop offset=".72" stop-color="#99a6bb" />
+      <stop offset="1" stop-color="#778296" />
     </linearGradient>
     <linearGradient id="silver" x2="0" y2="1">
-      <stop stop-color="#f6f8fc"/>
-      <stop offset=".56" stop-color="#e3e8f1"/>
-      <stop offset="1" stop-color="#c8d1e1"/>
+      <stop stop-color="#f6f8fc" />
+      <stop offset=".56" stop-color="#e3e8f1" />
+      <stop offset="1" stop-color="#c8d1e1" />
     </linearGradient>
 
-    <!-- The rails share a single silhouette so the joins stay solid. -->
-    <path id="rails" fill-rule="evenodd" d="M15.5 14H112.5V110H15.5Z
-      M31 23H97L82 38H46Z
-      M102.5 27.5V96.5L88.5 82.5V41.5Z
-      M97 101H31L46 86H82Z
-      M25.5 96.5V27.5L39.5 41.5V82.5Z
-      M48.5 46H79.5V78H48.5Z"/>
-    <clipPath id="front">
-      <use xlink:href="#rails" clip-rule="evenodd"/>
-    </clipPath>
-
+    
+    <path id="rails" fill-rule="evenodd" d="M15.5 14H112.5V110H15.5Z       M31 23H97L82 38H46Z       M102.5 27.5V96.5L88.5 82.5V41.5Z       M97 101H31L46 86H82Z       M25.5 96.5V27.5L39.5 41.5V82.5Z       M48.5 46H79.5V78H48.5Z" />
     <g id="corner">
-      <path d="M-12.5 0a12.5 12.5 0 1 1 25 0v4a12.5 12.5 0 1 1-25 0Z" fill="url(#side)"/>
-      <circle r="12.5" fill="#fff"/>
-      <circle cy=".85" r="11.65" fill="url(#silver)"/>
+      <path d="M-12.5 0a12.5 12.5 0 1 1 25 0v4a12.5 12.5 0 1 1-25 0Z" fill="url(#side)" />
+      <circle r="12.5" fill="#fff" />
+      <circle cy=".85" r="11.65" fill="url(#silver)" />
     </g>
     <g id="joint">
-      <path d="M-8.5 0a8.5 8.5 0 1 1 17 0v3.5a8.5 8.5 0 1 1-17 0Z" fill="url(#side)"/>
-      <circle r="8.5" fill="#fff"/>
-      <circle cy=".65" r="7.85" fill="url(#silver)"/>
+      <path d="M-8.5 0a8.5 8.5 0 1 1 17 0v3.5a8.5 8.5 0 1 1-17 0Z" fill="url(#side)" />
+      <circle r="8.5" fill="#fff" />
+      <circle cy=".65" r="7.85" fill="url(#silver)" />
     </g>
     <filter id="contact" x="-.12" y="-.12" width="1.24" height="1.24" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.45"/>
+      <feGaussianBlur stdDeviation="1.45" />
     </filter>
-  </defs>
+  <linearGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(10 0 0 85 15.5 20)" id="upright-cb1"><stop stop-color="#e7edf8" />
+      <stop offset=".16" stop-color="#c3cfe1" />
+      <stop offset="1" stop-color="#8f9cb4" />
+    </linearGradient><linearGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(10 0 0 85 102.5 20)" id="upright-cb2"><stop stop-color="#e7edf8" />
+      <stop offset=".16" stop-color="#c3cfe1" />
+      <stop offset="1" stop-color="#8f9cb4" />
+    </linearGradient><linearGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(9 0 0 40 39.5 42)" id="upright-cb3"><stop stop-color="#e7edf8" />
+      <stop offset=".16" stop-color="#c3cfe1" />
+      <stop offset="1" stop-color="#8f9cb4" />
+    </linearGradient><linearGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(9 0 0 40 79.5 42)" id="upright-cb4"><stop stop-color="#e7edf8" />
+      <stop offset=".16" stop-color="#c3cfe1" />
+      <stop offset="1" stop-color="#8f9cb4" />
+    </linearGradient></defs>
 
-  <use xlink:href="#rails" y="2.5" fill="#808ea5"/>
-  <use xlink:href="#rails" fill="#edf1f8"/>
-  <g clip-path="url(#front)">
-    <use xlink:href="#rails" y="1.4" fill="url(#bars)"/>
-    <rect x="15.5" y="20" width="10" height="85" fill="url(#upright)"/>
-    <rect x="102.5" y="20" width="10" height="85" fill="url(#upright)"/>
-    <rect x="39.5" y="42" width="9" height="40" fill="url(#upright)"/>
-    <rect x="79.5" y="42" width="9" height="40" fill="url(#upright)"/>
-  </g>
+  <use xlink:href="#rails" y="2.5" fill="#808ea5" />
+  <use xlink:href="#rails" fill="#edf1f8" />
+  <g>
+    <g transform="matrix(1 0 0 1 0 1.4)" fill="url(#bars)"><g><path d="M15.5 14L112.5 14L112.5 108.6L15.5 108.6L15.5 14ZM48.5 44.6L48.5 78L79.5 78L79.5 44.6ZM97 101L95.6 99.6L97 99.6L82 84.6L46 84.6L31 99.6L32.4 99.6L31 101ZM31 23L46 38L82 38L97 23L95.6 23L97 21.6L31 21.6L32.4 23ZM25.5 96.5L39.5 82.5L39.5 40.1L25.5 26.1ZM102.5 26.1L88.5 40.1L88.5 82.5L102.5 96.5Z" fill="url(#bars)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g><g><path d="M15.5 20L25.5 20L25.5 105L15.5 105L15.5 20Z" fill="url(#upright-cb1)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M102.5 20L112.5 20L112.5 105L102.5 105Z" fill="url(#upright-cb2)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M39.5 42L48.5 42L48.5 82L39.5 82Z" fill="url(#upright-cb3)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M79.5 42L88.5 42L88.5 82L79.5 82Z" fill="url(#upright-cb4)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g>
 
-  <!-- Shadows fall only on the rails. -->
-  <g clip-path="url(#front)">
+  
+  <g>
     <g transform="translate(0 5)" fill="#26334d" opacity=".32" filter="url(#contact)">
-      <circle cx="20.5" cy="18.5" r="12.5"/>
-      <circle cx="107.5" cy="18.5" r="12.5"/>
-      <circle cx="20.5" cy="105.5" r="12.5"/>
-      <circle cx="107.5" cy="105.5" r="12.5"/>
-      <circle cx="44" cy="42" r="8.5"/>
-      <circle cx="84" cy="42" r="8.5"/>
-      <circle cx="44" cy="82" r="8.5"/>
-      <circle cx="84" cy="82" r="8.5"/>
-    </g>
+      <g><path d="M15.5 9L28.631 9Q28.992 9.314 29.339 9.661Q32.822 13.144 32.991 18L31 18L32.927 19.927Q32.52 23.851 29.827 26.827L25.5 22.5L25.5 29.999Q23.207 31 20.5 31Q17.793 31 15.5 29.999Z" fill="#26334d" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M102.5 22.5L98.173 26.827Q95.48 23.851 95.073 19.927L97 18L95.009 18Q95.178 13.144 98.661 9.661Q99.008 9.314 99.369 9L112.5 9L112.5 29.999Q110.207 31 107.5 31Q104.793 31 102.5 29.999Z" fill="#26334d" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M32.991 105L15.5 105L15.5 94.001Q17.793 93 20.5 93Q25.678 93 29.339 96.661Q32.822 100.144 32.991 105Z" fill="#26334d" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M112.5 94.001L112.5 105L95.009 105Q95.178 100.144 98.661 96.661Q102.322 93 107.5 93Q110.207 93 112.5 94.001Z" fill="#26334d" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M48.5 41L48.5 49.232Q46.513 50.5 44 50.5Q41.487 50.5 39.5 49.232L39.5 36.5L38.508 35.508Q40.838 33.5 44 33.5Q47.521 33.5 50.01 35.99Q52.139 38.118 52.448 41Z" fill="#26334d" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M89.492 35.508L88.5 36.5L88.5 49.232Q86.513 50.5 84 50.5Q81.487 50.5 79.5 49.232L79.5 41L75.552 41Q75.861 38.118 77.99 35.99Q80.479 33.5 84 33.5Q87.162 33.5 89.492 35.508Z" fill="#26334d" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M35.514 81.486L39.5 77.5L39.5 74.768Q41.487 73.5 44 73.5Q47.521 73.5 50.01 75.99Q52.139 78.118 52.448 81L46 81L38.508 88.492Q38.243 88.264 37.99 88.01Q35.5 85.521 35.5 82Q35.5 81.74 35.514 81.486Z" fill="#26334d" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g><g><path d="M92.5 82Q92.5 85.521 90.01 88.01Q89.757 88.264 89.492 88.492L82 81L75.552 81Q75.861 78.118 77.99 75.99Q80.479 73.5 84 73.5Q86.513 73.5 88.5 74.768L88.5 77.5L92.486 81.486Q92.5 81.74 92.5 82Z" fill="#26334d" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g>
   </g>
-  <use xlink:href="#joint" x="44" y="42"/>
-  <use xlink:href="#joint" x="84" y="42"/>
-  <use xlink:href="#joint" x="44" y="82"/>
-  <use xlink:href="#joint" x="84" y="82"/>
-  <use xlink:href="#corner" x="20.5" y="18.5"/>
-  <use xlink:href="#corner" x="107.5" y="18.5"/>
-  <use xlink:href="#corner" x="20.5" y="105.5"/>
-  <use xlink:href="#corner" x="107.5" y="105.5"/>
+  <use xlink:href="#joint" x="44" y="42" />
+  <use xlink:href="#joint" x="84" y="42" />
+  <use xlink:href="#joint" x="44" y="82" />
+  <use xlink:href="#joint" x="84" y="82" />
+  <use xlink:href="#corner" x="20.5" y="18.5" />
+  <use xlink:href="#corner" x="107.5" y="18.5" />
+  <use xlink:href="#corner" x="20.5" y="105.5" />
+  <use xlink:href="#corner" x="107.5" y="105.5" />
 </svg>

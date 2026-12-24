@@ -1,59 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="edge">
-      <stop stop-color="#ce3343"/>
-      <stop offset=".12" stop-color="#ff8171"/>
-      <stop offset=".25" stop-color="#e65359"/>
-      <stop offset=".55" stop-color="#b04b97"/>
-      <stop offset=".86" stop-color="#6154cb"/>
-      <stop offset=".95" stop-color="#8779ef"/>
-      <stop offset="1" stop-color="#5042b5"/>
+      <stop stop-color="#ce3343" />
+      <stop offset=".12" stop-color="#ff8171" />
+      <stop offset=".25" stop-color="#e65359" />
+      <stop offset=".55" stop-color="#b04b97" />
+      <stop offset=".86" stop-color="#6154cb" />
+      <stop offset=".95" stop-color="#8779ef" />
+      <stop offset="1" stop-color="#5042b5" />
     </linearGradient>
     <linearGradient id="rim" x2="0" y2="1">
-      <stop stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#eeeeef"/>
+      <stop stop-color="#ffffff" />
+      <stop offset="1" stop-color="#eeeeef" />
     </linearGradient>
     <linearGradient id="wave">
-      <stop stop-color="#f04747"/>
-      <stop offset=".5" stop-color="#be519e"/>
-      <stop offset="1" stop-color="#5759e7"/>
+      <stop stop-color="#f04747" />
+      <stop offset=".5" stop-color="#be519e" />
+      <stop offset="1" stop-color="#5759e7" />
     </linearGradient>
     <linearGradient id="highlight">
-      <stop stop-color="#ff9e90"/>
-      <stop offset=".5" stop-color="#ef9bd0"/>
-      <stop offset="1" stop-color="#b7baff"/>
+      <stop stop-color="#ff9e90" />
+      <stop offset=".5" stop-color="#ef9bd0" />
+      <stop offset="1" stop-color="#b7baff" />
     </linearGradient>
     <linearGradient id="depth">
-      <stop stop-color="#bb1e33"/>
-      <stop offset=".5" stop-color="#8f306f"/>
-      <stop offset="1" stop-color="#4331b8"/>
+      <stop stop-color="#bb1e33" />
+      <stop offset=".5" stop-color="#8f306f" />
+      <stop offset="1" stop-color="#4331b8" />
     </linearGradient>
     <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.35"/>
+      <feGaussianBlur stdDeviation="1.35" />
     </filter>
-    <path id="play" d="M17 23.05A16 16 0 0 1 41 9.19L105 46.14A16 16 0 0 1 105 73.86L41 110.81A16 16 0 0 1 17 96.95Z"/>
-    <clipPath id="front"><use xlink:href="#play"/></clipPath>
-    <path id="audio" d="M30 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z
-      M38 55.5a4.5 4.5 0 0 1 9 0v7a4.5 4.5 0 0 1-9 0Z
-      M50.5 37.5a4.5 4.5 0 0 1 9 0v43a4.5 4.5 0 0 1-9 0Z
-      M63 49.5a4.5 4.5 0 0 1 9 0v19a4.5 4.5 0 0 1-9 0Z
-      M80 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z
-      M92.5 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z"/>
-    <clipPath id="inside"><use xlink:href="#audio"/></clipPath>
-    <clipPath id="upper"><use xlink:href="#audio" y="-1.6"/></clipPath>
-  </defs>
+    <path id="play" d="M17 23.05A16 16 0 0 1 41 9.19L105 46.14A16 16 0 0 1 105 73.86L41 110.81A16 16 0 0 1 17 96.95Z" />
+    <path id="audio" d="M30 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z       M38 55.5a4.5 4.5 0 0 1 9 0v7a4.5 4.5 0 0 1-9 0Z       M50.5 37.5a4.5 4.5 0 0 1 9 0v43a4.5 4.5 0 0 1-9 0Z       M63 49.5a4.5 4.5 0 0 1 9 0v19a4.5 4.5 0 0 1-9 0Z       M80 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z       M92.5 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z" />
+    <linearGradient x2="0" y2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(96.0062 0 0 106.239 17 6.88052)" id="rim-cb1"><stop stop-color="#ffffff" />
+      <stop offset="1" stop-color="#eeeeef" />
+    </linearGradient><linearGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(71.5 0 0 52 25.5 33)" id="highlight-cb2"><stop stop-color="#ff9e90" />
+      <stop offset=".5" stop-color="#ef9bd0" />
+      <stop offset="1" stop-color="#b7baff" />
+    </linearGradient><linearGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(71.5 0 0 52 25.5 33)" id="wave-cb3"><stop stop-color="#f04747" />
+      <stop offset=".5" stop-color="#be519e" />
+      <stop offset="1" stop-color="#5759e7" />
+    </linearGradient></defs>
 
-  <path fill="url(#edge)" d="M17 60H113V68A16 16 0 0 1 105 81.86L41 118.81A16 16 0 0 1 17 104.95Z"/>
-  <use xlink:href="#play" fill="#e0e0e3"/>
-  <g clip-path="url(#front)">
-    <use xlink:href="#play" fill="none" stroke="url(#rim)" stroke-width="4.4"/>
-    <use xlink:href="#audio" y="3.25" fill="#38293d" opacity=".28" filter="url(#shadow)"/>
-  </g>
-  <use xlink:href="#audio" fill="url(#depth)"/>
-  <g clip-path="url(#inside)">
-    <g clip-path="url(#upper)">
-      <use xlink:href="#audio" fill="url(#highlight)"/>
-      <use xlink:href="#audio" y="1.6" fill="url(#wave)"/>
-    </g>
+  <path fill="url(#edge)" d="M17 60H113V68A16 16 0 0 1 105 81.86L41 118.81A16 16 0 0 1 17 104.95Z" />
+  <use xlink:href="#play" fill="#e0e0e3" />
+  <g>
+    <g fill="none" stroke="url(#rim)" stroke-width="4.4"><g><path d="M17 23.05Q16.998 13.811 24.998 9.191Q32.999 4.571 41 9.19L105 46.14Q113.006 50.758 113.006 60Q113.006 69.242 105 73.86L41 110.81Q32.999 115.429 24.998 110.809Q16.998 106.189 17 96.95ZM19.2 96.95Q19.198 104.919 26.099 108.904Q32.999 112.889 39.9 108.905L103.901 71.954Q110.806 67.972 110.806 60Q110.806 52.028 103.9 48.045L39.9 11.095Q32.999 7.111 26.099 11.096Q19.198 15.081 19.2 23.05L19.2 96.95Z" fill="url(#rim-cb1)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g><g transform="matrix(1 0 0 1 0 3.25)" fill="#38293d" opacity=".28" filter="url(#shadow)"><g><path d="M50.5 37.5Q50.5 35.636 51.818 34.318Q53.136 33 55 33Q56.864 33 58.182 34.318Q59.5 35.636 59.5 37.5L59.5 80.5Q59.5 82.364 58.182 83.682Q56.864 85 55 85Q53.136 85 51.818 83.682Q50.5 82.364 50.5 80.5ZM63 49.5Q63 47.636 64.318 46.318Q65.636 45 67.5 45Q69.364 45 70.682 46.318Q72 47.636 72 49.5L72 68.5Q72 70.364 70.682 71.682Q69.364 73 67.5 73Q65.636 73 64.318 71.682Q63 70.364 63 68.5ZM38 55.5Q38 53.636 39.318 52.318Q40.636 51 42.5 51Q44.364 51 45.682 52.318Q47 53.636 47 55.5L47 62.5Q47 64.364 45.682 65.682Q44.364 67 42.5 67Q40.636 67 39.318 65.682Q38 64.364 38 62.5ZM92.5 54.5Q94.364 54.5 95.682 55.818Q97 57.136 97 59Q97 60.864 95.682 62.182Q94.364 63.5 92.5 63.5Q90.636 63.5 89.318 62.182Q88 60.864 88 59Q88 57.136 89.318 55.818Q90.636 54.5 92.5 54.5ZM80 54.5Q81.864 54.5 83.182 55.818Q84.5 57.136 84.5 59Q84.5 60.864 83.182 62.182Q81.864 63.5 80 63.5Q78.136 63.5 76.818 62.182Q75.5 60.864 75.5 59Q75.5 57.136 76.818 55.818Q78.136 54.5 80 54.5ZM30 54.5Q31.864 54.5 33.182 55.818Q34.5 57.136 34.5 59Q34.5 60.864 33.182 62.182Q31.864 63.5 30 63.5Q28.136 63.5 26.818 62.182Q25.5 60.864 25.5 59Q25.5 57.136 26.818 55.818Q28.136 54.5 30 54.5Z" fill="#38293d" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g></g>
+  <use xlink:href="#audio" fill="url(#depth)" />
+  <g>
+    <g>
+      <g fill="url(#highlight)"><g><path d="M50.5 37.5Q50.5 35.636 51.818 34.318Q53.136 33 55 33Q56.864 33 58.182 34.318Q59.5 35.636 59.5 37.5L59.5 78.9Q59.5 80.764 58.182 82.082Q56.864 83.4 55 83.4Q53.136 83.4 51.818 82.082Q50.5 80.764 50.5 78.9ZM63 49.5Q63 47.636 64.318 46.318Q65.636 45 67.5 45Q69.364 45 70.682 46.318Q72 47.636 72 49.5L72 66.9Q72 68.764 70.682 70.082Q69.364 71.4 67.5 71.4Q65.636 71.4 64.318 70.082Q63 68.764 63 66.9ZM38 55.5Q38 53.636 39.318 52.318Q40.636 51 42.5 51Q44.364 51 45.682 52.318Q47 53.636 47 55.5L47 60.9Q47 62.764 45.682 64.082Q44.364 65.4 42.5 65.4Q40.636 65.4 39.318 64.082Q38 62.764 38 60.9ZM92.5 54.5Q94.364 54.5 95.682 55.818Q96.67 56.807 96.918 58.102Q96.927 58.151 96.935 58.2Q96.708 59.556 95.682 60.582Q94.364 61.9 92.5 61.9Q90.636 61.9 89.318 60.582Q88.292 59.556 88.065 58.2Q88.292 56.844 89.318 55.818Q90.636 54.5 92.5 54.5ZM80 54.5Q81.864 54.5 83.182 55.818Q84.17 56.807 84.418 58.102Q84.427 58.151 84.435 58.2Q84.208 59.556 83.182 60.582Q81.864 61.9 80 61.9Q78.136 61.9 76.818 60.582Q75.792 59.556 75.565 58.2Q75.792 56.844 76.818 55.818Q78.136 54.5 80 54.5ZM30 54.5Q31.864 54.5 33.182 55.818Q34.17 56.807 34.418 58.102Q34.427 58.151 34.435 58.2Q34.208 59.556 33.182 60.582Q31.864 61.9 30 61.9Q28.136 61.9 26.818 60.582Q25.792 59.556 25.565 58.2Q25.792 56.844 26.818 55.818Q28.136 54.5 30 54.5Z" fill="url(#highlight-cb2)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g><g transform="matrix(1 0 0 1 0 1.6)" fill="url(#wave)"><g><path d="M50.5 37.5Q50.5 35.636 51.818 34.318Q53.136 33 55 33Q56.864 33 58.182 34.318Q59.5 35.636 59.5 37.5L59.5 77.3Q59.5 79.164 58.182 80.482Q56.864 81.8 55 81.8Q53.136 81.8 51.818 80.482Q50.5 79.164 50.5 77.3L50.5 37.5ZM63 49.5Q63 47.636 64.318 46.318Q65.636 45 67.5 45Q69.364 45 70.682 46.318Q72 47.636 72 49.5L72 65.3Q72 67.164 70.682 68.482Q69.364 69.8 67.5 69.8Q65.636 69.8 64.318 68.482Q63 67.164 63 65.3L63 49.5ZM38 55.5Q38 53.636 39.318 52.318Q40.636 51 42.5 51Q44.364 51 45.682 52.318Q47 53.636 47 55.5L47 59.3Q47 61.164 45.682 62.482Q44.364 63.8 42.5 63.8Q40.636 63.8 39.318 62.482Q38 61.164 38 59.3L38 55.5ZM92.5 54.5Q94.364 54.5 95.682 55.818Q96.393 56.529 96.721 57.4Q96.393 58.271 95.682 58.982Q94.364 60.3 92.5 60.3Q90.636 60.3 89.318 58.982Q88.607 58.271 88.279 57.4Q88.607 56.529 89.318 55.818Q90.636 54.5 92.5 54.5ZM30 54.5Q31.864 54.5 33.182 55.818Q33.893 56.529 34.221 57.4Q33.893 58.271 33.182 58.982Q31.864 60.3 30 60.3Q28.136 60.3 26.818 58.982Q26.107 58.271 25.779 57.4Q26.107 56.529 26.818 55.818Q28.136 54.5 30 54.5ZM80 54.5Q81.864 54.5 83.182 55.818Q83.893 56.529 84.221 57.4Q83.893 58.271 83.182 58.982Q81.864 60.3 80 60.3Q78.136 60.3 76.818 58.982Q76.107 58.271 75.779 57.4Q76.107 56.529 76.818 55.818Q78.136 54.5 80 54.5Z" fill="url(#wave-cb3)" stroke="none" fill-rule="nonzero" fill-opacity="1" /></g></g></g>
   </g>
 </svg>
