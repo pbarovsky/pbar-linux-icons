@@ -10,7 +10,7 @@
 | Папки, включая цветные и тематические | [MacTahoe](https://github.com/vinceliuice/MacTahoe-icon-theme) |
 | Иконки архивов (zip, tar, 7z, rar и др.) | MacTahoe |
 | Иконки Nautilus и Dolphin | голубая папка MacTahoe |
-| Битрикс24: приложение и значки статуса в трее | свои, в стиле Neuwaita (`custom/`) |
+| Битрикс24 (приложение и значки статуса в трее), RSCode | свои, в стиле Neuwaita (`custom/`) |
 | Монохромные иконки: трей, панель, кнопки в приложениях | [Papirus-Dark](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) |
 | Всё остальное | Papirus-Dark, затем breeze-dark и hicolor |
 
@@ -148,7 +148,12 @@ KDE ищет иконку сначала целиком внутри основ�
 - `apps/bitrix24-chat.svg`: зелёная плитка с репликой «24»;
 - `status/bitrix24-online|away|break|dnd|offline.svg`: значки трея 32×32. Облако чисто белое, «24» в нём прорезаны насквозь, теней нет. Цветной только значок статуса справа вверху; «не в сети» — полупрозрачное облако без значка.
 
-Иконки генерирует `custom/bitrix24.py` (нужен python3-skia-pathops). Чтобы что-то поменять, правьте скрипт, затем запустите его и `./build.py`. В этих иконках нет `filter`, `mask` и `clipPath`: KDE их не рисует.
+RSCode (`Icon=rscode`):
+
+- `apps/rscode-1.svg` … `rscode-4.svg`: варианты (оранжевая, тёмная и светлая плитки, свободная форма);
+- `apps/rscode.svg`: ссылка на выбранный вариант, сейчас `rscode-1.svg`. Выбор задаёт `CHOSEN` в `custom/rscode.py`.
+
+Иконки генерируют `custom/bitrix24.py` и `custom/rscode.py` (нужен python3-skia-pathops), общие заготовки лежат в `custom/neuwaita.py`. Чтобы что-то поменять, правьте нужный скрипт, затем запустите его и `./build.py`. В этих иконках нет `filter`, `mask` и `clipPath`: KDE их не рисует.
 
 ### Трей Битрикс24
 

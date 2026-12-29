@@ -17,62 +17,10 @@ QtSvg (KDE) не рисует. Тень логотипа — жёсткая ко
 import sys
 from pathlib import Path
 
-import pathops
+sys.dont_write_bytecode = True
+from neuwaita import D, circle, move, op, parse_d, path, rrect, stroke, svg, tile, union  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
-sys.dont_write_bytecode = True
-sys.path.insert(0, str(HERE.parent))
-from clipbake import ellipse, fmt_d, parse_d  # noqa: E402
-
-U, I, D = pathops.PathOp.UNION, pathops.PathOp.INTERSECTION, pathops.PathOp.DIFFERENCE
-
-
-# ------------------------------------------------------------------ геометрия
-def op(a, b, how):
-    for p in (a, b):
-        p.convertConicsToQuads()
-    return pathops.op(a, b, how)
-
-
-def union(*paths):
-    out = paths[0]
-    for p in paths[1:]:
-        out = op(out, p, U)
-    return out
-
-
-def rrect(x, y, w, h, r):
-    p = pathops.Path()
-    cw, small = pathops.Direction.CW, pathops.ArcSize.SMALL
-    p.moveTo(x + r, y)
-    p.lineTo(x + w - r, y)
-    p.arcTo(r, r, 0, small, cw, x + w, y + r)
-    p.lineTo(x + w, y + h - r)
-    p.arcTo(r, r, 0, small, cw, x + w - r, y + h)
-    p.lineTo(x + r, y + h)
-    p.arcTo(r, r, 0, small, cw, x, y + h - r)
-    p.lineTo(x, y + r)
-    p.arcTo(r, r, 0, small, cw, x + r, y)
-    p.close()
-    p.convertConicsToQuads()
-    return p
-
-
-def circle(cx, cy, r):
-    p = ellipse(cx, cy, r, r)
-    p.convertConicsToQuads()
-    return p
-
-
-def move(p, dx=0.0, dy=0.0, s=1.0):
-    return p.transform(s, 0, 0, s, dx, dy)
-
-
-def stroke(d, width):
-    p = parse_d(d)
-    p.stroke(width, pathops.LineCap.ROUND_CAP, pathops.LineJoin.ROUND_JOIN, 4)
-    p.convertConicsToQuads()
-    return pathops.simplify(p)
 
 
 # Облако в единичных координатах: ширина 70 (x −35…35), y −29…20, низ плоский
@@ -107,10 +55,6 @@ def logo(shape, dx, dy, s, digits_at=(0, 5), digits_scale=0.8):
 
 
 # ------------------------------------------------------------------- вывод
-def path(d, fill, extra=""):
-    return f'  <path fill="{fill}"{extra} d="{fmt_d(d)}"/>\n'
-
-
 def shaded_logo(body, num, c):
     """Логотип с тональной объёмностью (как самолётик Telegram) и тенью."""
     out = path(move(body, 0, 3.5), c["shadow"], c.get("shadow_extra", ""))
@@ -121,32 +65,9 @@ def shaded_logo(body, num, c):
     return out
 
 
-def svg(size, defs, body):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" '
-            f'viewBox="0 0 {size} {size}">\n <defs>\n{defs} </defs>\n{body}</svg>\n')
-
-
-def stops(*pairs):
-    return "".join(f'   <stop offset="{o}" stop-color="{c}"/>\n' for o, c in pairs)
-
-
 def tile_icon(c, body, num):
-    defs = (
-        '  <linearGradient id="depth" x1="11.5" y1="0" x2="116.5" y2="0" gradientUnits="userSpaceOnUse">\n'
-        + stops((0, c["depth"]), (0.05, c["depth_light"]), (0.1, c["depth"]),
-                (0.9, c["depth"]), (0.95, c["depth_light"]), (1, c["depth"]))
-        + '  </linearGradient>\n'
-        '  <linearGradient id="rim" x1="64" y1="112.5" x2="64" y2="7.5" gradientUnits="userSpaceOnUse">\n'
-        + stops((0, c["rim_bottom"]), (1, c["rim_top"]))
-        + '  </linearGradient>\n'
-        '  <linearGradient id="face" x1="64" y1="9.6" x2="64" y2="110.4" gradientUnits="userSpaceOnUse">\n'
-        + stops((0, c["face_top"]), (1, c["face_bottom"]))
-        + '  </linearGradient>\n')
-    out = ('  <rect id="rect440" x="11.5" y="15.5" width="105" height="105" rx="13" ry="13" fill="url(#depth)"/>\n'
-           '  <rect id="rect358" x="11.5" y="7.5" width="105" height="105" rx="13" ry="13" fill="url(#rim)"/>\n'
-           '  <rect id="rect338" x="13.622333" y="9.6223326" width="100.75533" height="100.75533" '
-           'rx="12" ry="12" fill="url(#face)"/>\n')
-    return svg(128, defs, out + shaded_logo(body, num, c))
+    defs, base = tile(c)
+    return svg(128, defs, base + shaded_logo(body, num, c))
 
 
 # ------------------------------------------------------------------ цвета
