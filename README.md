@@ -10,6 +10,7 @@
 | Папки, включая цветные и тематические | [MacTahoe](https://github.com/vinceliuice/MacTahoe-icon-theme) |
 | Иконки архивов (zip, tar, 7z, rar и др.) | MacTahoe |
 | Иконки Nautilus и Dolphin | голубая папка MacTahoe |
+| Битрикс24: приложение и значки статуса в трее | свои, в стиле Neuwaita (`custom/`) |
 | Монохромные иконки: трей, панель, кнопки в приложениях | [Papirus-Dark](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) |
 | Всё остальное | Papirus-Dark, затем breeze-dark и hicolor |
 
@@ -136,6 +137,29 @@ git -C ~/.local/share/icons/Neuwaita pull
 ### Почему в теме много копий иконок Papirus
 
 KDE ищет иконку сначала целиком внутри основной темы. Если иконки с точным именем нет, KDE берёт из этой же темы похожую: вместо `audio-volume-high` подойдёт `audio-x-generic`. До Papirus он в этом случае уже не доходит. Поэтому такие иконки Papirus и breeze-dark скопированы в каталог `fallback/`, чтобы KDE находил их до того, как подставит неподходящую.
+
+## Свои иконки
+
+Иконки, которых нет в Neuwaita, нарисованы в его стиле (по [GUIDELINES.md](https://github.com/codebyfog/Neuwaita/blob/main/GUIDELINES.md)) и лежат в `custom/<категория>/`. При сборке они копируются в `scalable/<категория>/` и перекрывают одноимённые иконки Neuwaita.
+
+Сейчас там Битрикс24:
+
+- `apps/bitrix24-web.svg`: синяя плитка с облаком «24»; `apps/bitrix24.svg` — ссылка на неё;
+- `apps/bitrix24-chat.svg`: зелёная плитка с репликой «24»;
+- `status/bitrix24-online|away|break|dnd|offline.svg`: значки трея 32×32. Облако чисто белое, «24» в нём прорезаны насквозь, теней нет. Цветной только значок статуса справа вверху; «не в сети» — полупрозрачное облако без значка.
+
+Иконки генерирует `custom/bitrix24.py` (нужен python3-skia-pathops). Чтобы что-то поменять, правьте скрипт, затем запустите его и `./build.py`. В этих иконках нет `filter`, `mask` и `clipPath`: KDE их не рисует.
+
+### Трей Битрикс24
+
+Без непрочитанных Битрикс24 просит у темы иконку по имени (`bitrix24-online` и т. п.), и её находит pbar_icons. С непрочитанными он рисует счётчик поверх PNG из `/usr/share/icons/hicolor/` и тему не спрашивает. Эти PNG подменяет `b24-tray-icon.sh`, отрисовывая их из тех же SVG:
+
+```
+./b24-tray-icon.sh --restart   # подменить PNG и перезапустить Битрикс24 и панель
+./b24-tray-icon.sh --restore   # вернуть оригинальные PNG
+```
+
+Скрипту нужны `sudo` и `rsvg-convert` (`sudo apt install librsvg2-bin`). После изменения иконок запустите его снова.
 
 ## Лицензия
 

@@ -2,6 +2,7 @@
 """Сборка темы pbar_icons.
 
   - цветные значки (apps, mimetypes, places, status) — Neuwaita
+  - свои иконки в стиле Neuwaita (Битрикс24) — custom/
   - папки (все цвета и типы) — MacTahoe-dark / MacTahoe
   - архивы (zip, tar, 7z, rar…) — MacTahoe
   - symbolic / трей / стрелки / точки — Papirus-Dark
@@ -62,8 +63,9 @@ def read_index(theme: Path) -> configparser.ConfigParser:
 
 
 # ---------------------------------------------------------------- очистка
+KEEP = {"custom"}  # свои иконки (исходники), не результат сборки
 for p in OUT.iterdir():
-    if p.is_dir() and not p.name.startswith("."):
+    if p.is_dir() and not p.name.startswith(".") and p.name not in KEEP:
         shutil.rmtree(p)
 (OUT / "icon-theme.cache").unlink(missing_ok=True)
 
@@ -98,6 +100,17 @@ for cat in ("apps", "mimetypes", "places", "status"):
 for f in (OUT / "scalable").rglob("*"):
     if f.is_symlink() and not f.exists():
         f.unlink()
+
+# -------------------------------------------- 1a. Свои иконки (custom/)
+# Нарисованы в стиле Neuwaita и перекрывают одноимённые иконки из Neuwaita.
+# custom/<категория>/*.svg -> scalable/<категория>/. Исходники и скрипты,
+# которые их генерируют, лежат там же (например, custom/bitrix24.py).
+for src in sorted((OUT / "custom").glob("*/*.svg")):
+    cat = src.parent.name
+    dst = add_dir(f"scalable/{cat}", Context=CTX[cat], Size="128", MinSize="8", MaxSize="512", Type="Scalable")
+    (dst / src.name).unlink(missing_ok=True)
+    shutil.copy2(src, dst / src.name, follow_symlinks=False)
+    ours.add(src.stem)
 
 # ------------------------------------------------------ 2. Папки MacTahoe
 # Вместе с папками — корзина (пустая и полная), чтобы в «Точках входа»
