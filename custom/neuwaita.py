@@ -63,6 +63,13 @@ def skew_x(p, degrees):
     return p.transform(1, 0, math.tan(math.radians(degrees)), 1, 0, 0)
 
 
+def rotate(p, degrees, cx=0.0, cy=0.0):
+    """Поворот по часовой стрелке (ось y направлена вниз) вокруг (cx, cy)."""
+    a = math.radians(degrees)
+    c, s = math.cos(a), math.sin(a)
+    return p.transform(c, s, -s, c, cx - c * cx + s * cy, cy - s * cx - c * cy)
+
+
 def stroke(d, width):
     p = parse_d(d)
     p.stroke(width, pathops.LineCap.ROUND_CAP, pathops.LineJoin.ROUND_JOIN, 4)
@@ -104,6 +111,23 @@ def tile(c):
             '  <rect id="rect358" x="11.5" y="7.5" width="105" height="105" rx="13" ry="13" fill="url(#rim)"/>\n'
             '  <rect id="rect338" x="13.622333" y="9.6223326" width="100.75533" height="100.75533" '
             'rx="12" ry="12" fill="url(#face)"/>\n')
+    return defs, body
+
+
+def disc(c):
+    """Стандартный диск Neuwaita: «толщина»-капсула, ободок, лицевая сторона.
+
+    Возвращает (defs, слои). Ключи c: face, rim_bottom, rim_top, depth,
+    depth_light. face может быть и ссылкой на градиент (url(#…)).
+    """
+    defs = (gradient("discDepth", 9, 0, 119, 0,
+                     (0, c["depth"]), (0.3, c["depth"]), (0.5, c["depth_light"]),
+                     (0.7, c["depth"]), (1, c["depth"]))
+            + gradient("discRim", 64, 115, 64, 5, (0, c["rim_bottom"]), (1, c["rim_top"])))
+    body = ('  <path id="circle1035" fill="url(#discDepth)" d="M 64 5 A 55 55 0 0 0 9 60 L 9 68 '
+            'A 55 55 0 0 0 64 123 A 55 55 0 0 0 119 68 L 119 60 A 55 55 0 0 0 64 5 z"/>\n'
+            '  <circle id="path953" cx="64" cy="60" r="55" fill="url(#discRim)"/>\n'
+            f'  <circle id="circle417" cx="64" cy="60" r="52.613155" fill="{c["face"]}"/>\n')
     return defs, body
 
 

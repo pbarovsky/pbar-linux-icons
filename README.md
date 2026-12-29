@@ -10,7 +10,7 @@
 | Папки, включая цветные и тематические | [MacTahoe](https://github.com/vinceliuice/MacTahoe-icon-theme) |
 | Иконки архивов (zip, tar, 7z, rar и др.) | MacTahoe |
 | Иконки Nautilus и Dolphin | голубая папка MacTahoe |
-| Битрикс24 (приложение и значки статуса в трее), RSCode | свои, в стиле Neuwaita (`custom/`) |
+| Битрикс24 (приложение и значки статуса в трее), RSCode, Google Chrome (серый), Helium, Slack | свои, в стиле Neuwaita (`custom/`) |
 | Монохромные иконки: трей, панель, кнопки в приложениях | [Papirus-Dark](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) |
 | Всё остальное | Papirus-Dark, затем breeze-dark и hicolor |
 
@@ -150,10 +150,17 @@ KDE ищет иконку сначала целиком внутри основ�
 
 RSCode (`Icon=rscode`):
 
-- `apps/rscode-1.svg` … `rscode-4.svg`: варианты (оранжевая, тёмная и светлая плитки, свободная форма);
-- `apps/rscode.svg`: ссылка на выбранный вариант, сейчас `rscode-1.svg`. Выбор задаёт `CHOSEN` в `custom/rscode.py`.
+- `apps/rscode.svg` → `rscode-1.svg`: оранжевая плитка с тёмной капсулой.
 
-Иконки генерируют `custom/bitrix24.py` и `custom/rscode.py` (нужен python3-skia-pathops), общие заготовки лежат в `custom/neuwaita.py`. Чтобы что-то поменять, правьте нужный скрипт, затем запустите его и `./build.py`. В этих иконках нет `filter`, `mask` и `clipPath`: KDE их не рисует.
+Google Chrome, Helium и Slack устроены так же: рисунок лежит в `<имя>-N.svg`, а основная иконка — ссылка на него (номер задаёт `CHOSEN` в скрипте):
+
+- `google-chrome.svg` → `google-chrome-2.svg`: серый диск со светлой «вертушкой»; `com.google.Chrome.svg` — ссылка на него;
+- `helium.svg` → `helium-1.svg`: синяя плитка со свечением и звездой из Papirus;
+- `slack.svg` → `slack-1.svg`: белый диск; `com.slack.Slack.svg` — ссылка на него.
+
+Ярлык Slack из пакета указывает прямо на `/usr/share/pixmaps/slack.png`, поэтому для темы нужен локальный ярлык `~/.local/share/applications/slack.desktop` с `Icon=slack`.
+
+Иконки генерируют скрипты `custom/<имя>.py` (нужен python3-skia-pathops), общие заготовки лежат в `custom/neuwaita.py`. Чтобы попробовать другой вариант, добавьте его в словарь `VARIANTS` скрипта под новым номером и поменяйте `CHOSEN`. Чтобы что-то поменять, правьте нужный скрипт, затем запустите его и `./build.py`. В этих иконках нет `filter`, `mask` и `clipPath`: KDE их не рисует.
 
 ### Трей Битрикс24
 
