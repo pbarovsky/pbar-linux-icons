@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
+ <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#dedede; }</style>
+ <path class="ColorScheme-Text" fill="currentColor" d="M8.75 5L8.75 7.25L15 7.25Q16.75 7.25 16.75 9L16.75 15.25L19 15.25Q19.75 15.25 19.75 16Q19.75 16.75 19 16.75L16.75 16.75L16.75 19Q16.75 19.75 16 19.75Q15.25 19.75 15.25 19L15.25 16.75L9 16.75Q7.25 16.75 7.25 15L7.25 8.75L5 8.75Q4.25 8.75 4.25 8Q4.25 7.25 5 7.25L7.25 7.25L7.25 5Q7.25 4.25 8 4.25Q8.75 4.25 8.75 5ZM8.75 8.75L8.75 15Q8.75 15.25 9 15.25L15.25 15.25L15.25 9Q15.25 8.75 15 8.75L8.75 8.75Z"/>
+</svg>

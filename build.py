@@ -5,7 +5,8 @@
   - свои иконки в стиле Neuwaita (Битрикс24) — custom/
   - папки (все цвета и типы) — MacTahoe-dark / MacTahoe
   - архивы (zip, tar, 7z, rar…) — MacTahoe
-  - symbolic / трей / стрелки / точки — Papirus-Dark
+  - symbolic / трей / действия — тонкие линии Tabler Icons (custom/symbolic.py)
+  - то, чего нет в Tabler-наборе, — Papirus-Dark
     (symbolic перекрашены в светлый цвет под тёмную тему)
   - всё остальное — Papirus-Dark -> breeze-dark -> hicolor
   - clip-path во всех SVG запекается в геометрию (clipbake.py): QtSvg в KDE
@@ -30,6 +31,8 @@ from pathlib import Path
 sys.dont_write_bytecode = True  # без __pycache__ в каталоге темы
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import clipbake  # noqa: E402  (нужен python3-skia-pathops)
+sys.path.insert(0, str(Path(__file__).resolve().parent / "custom"))
+import symbolic  # noqa: E402
 
 HOME = Path.home()
 NEUWAITA = HOME / ".local/share/icons/Neuwaita"
@@ -107,6 +110,8 @@ for f in (OUT / "scalable").rglob("*"):
 # которые их генерируют, лежат там же (например, custom/bitrix24.py).
 for src in sorted((OUT / "custom").glob("*/*.svg")):
     cat = src.parent.name
+    if cat not in CTX:  # custom/tabler — исходники для symbolic.py
+        continue
     dst = add_dir(f"scalable/{cat}", Context=CTX[cat], Size="128", MinSize="8", MaxSize="512", Type="Scalable")
     (dst / src.name).unlink(missing_ok=True)
     shutil.copy2(src, dst / src.name, follow_symlinks=False)
@@ -242,6 +247,14 @@ for n in FILE_MANAGER_ICONS:
     os.symlink("../../folders/scalable/folder.svg", apps_dir / f"{n}.svg")
     ours.add(n)
 
+# ------------------------- 3c. Тонкие символьные иконки (Tabler Icons)
+# Трей, панель, действия в приложениях и *-symbolic: линии Tabler, переведённые
+# в заливку (см. custom/symbolic.py). Имена без -symbolic заменяются, только
+# если в Papirus они монохромные и в теме выше нет цветной иконки с этим именем.
+tabler_dir = add_dir("scalable/symbolic", Context="Actions", Size="16", MinSize="8", MaxSize="512", Type="Scalable")
+tabler_names = symbolic.generate(tabler_dir, papirus, colored=set(ours), breeze=FALLBACKS[1][1])
+ours |= tabler_names
+
 # ----------------------- 4. Symbolic / панель / трей — из Papirus-Dark
 # Иконки панели и действий Papirus-Dark уже светлые (#dfdfdf) и берутся через
 # наследование. А symbolic у Papirus-Dark общие с Papirus: ColorScheme-Text =
@@ -290,7 +303,7 @@ for kde, pap in KDE_TO_PAPIRUS.items():
     for suffix in ("", "-symbolic"):
         if kde + suffix not in ours:
             aliases[kde + suffix] = pap
-for dst in sym_dirs:
+for dst in [tabler_dir, *sym_dirs]:
     for n, target in aliases.items():
         t = dst / f"{target}-symbolic.svg"
         if t.exists() and not (dst / f"{n}.svg").exists():
@@ -395,4 +408,4 @@ for d in dirs:
 (OUT / "index.theme").write_text("\n".join(lines), encoding="utf-8")
 
 subprocess.run(["gtk-update-icon-cache", "-f", "-q", str(OUT)], check=False)
-print(f"Готово: {OUT}  (имён: {len(ours)}, явных фолбэков: {fb_count}, запечено clip-path: {baked})")
+print(f"Готово: {OUT}  (имён: {len(ours)}, тонких символьных: {len(tabler_names)}, явных фолбэков: {fb_count}, запечено clip-path: {baked})")
